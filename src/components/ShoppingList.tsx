@@ -1,19 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { X, Copy, Check, ShoppingCart } from 'lucide-react';
-import { ScoredRecipe } from '../types/recipe';
-import { toPersianDigits } from '../utils/recommendationEngine';
+import { Language, ScoredRecipe } from '../types/recipe';
+import { formatDigits } from '../utils/recommendationEngine';
+import { translateIngredient, UI_TEXT } from '../i18n/translations';
 
 interface ShoppingListProps {
   recipe: ScoredRecipe | null;
   onClose: () => void;
+  lang: Language;
 }
 
-export const ShoppingList: React.FC<ShoppingListProps> = ({
-  recipe,
-  onClose,
-}) => {
+export function ShoppingList({ recipe, onClose, lang }: ShoppingListProps) {
   const [checkedItems, setCheckedItems] = useState<Record<string, boolean>>({});
   const [copied, setCopied] = useState(false);
+  const t = UI_TEXT[lang];
 
   useEffect(() => {
     setCheckedItems({});
@@ -23,14 +23,19 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
   if (!recipe) return null;
 
   const missing = recipe.missingIngredients;
+  const dishName = lang === 'fa' ? recipe.name : recipe.nameEn;
 
   const toggleItem = (item: string) => {
     setCheckedItems((prev) => ({ ...prev, [item]: !prev[item] }));
   };
 
   const handleCopy = async () => {
-    const text = `لیست خرید برای «${recipe.name}»:\n${missing
-      .map((item) => `- ${item}`)
+    const header =
+      lang === 'fa'
+        ? `لیست خرید برای «${dishName}»:`
+        : `Shopping List for "${dishName}":`;
+    const text = `${header}\n${missing
+      .map((item) => `- ${translateIngredient(item, lang)}`)
       .join('\n')}`;
 
     try {
@@ -38,7 +43,6 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
     } catch {
-      // Fallback for restricted clipboard contexts
       const textarea = document.createElement('textarea');
       textarea.value = text;
       document.body.appendChild(textarea);
@@ -66,16 +70,18 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
             <ShoppingCart className="w-5 h-5 text-orange-600" />
             <div>
               <h2 className="text-base font-extrabold text-stone-900">
-                لیست خرید
+                {t.shoppingTitle}
               </h2>
-              <p className="text-xs text-stone-500">برای تهیه {recipe.name}</p>
+              <p className="text-xs text-stone-500">
+                {t.shoppingFor} {dishName}
+              </p>
             </div>
           </div>
 
           <button
             type="button"
             onClick={onClose}
-            aria-label="بستن"
+            aria-label={t.close}
             className="p-1.5 rounded-xl text-stone-500 hover:bg-stone-200/70"
           >
             <X className="w-5 h-5" />
@@ -85,12 +91,12 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
         <div className="p-5">
           {missing.length === 0 ? (
             <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-xl text-center font-medium">
-              هیچ ماده کمبودی وجود ندارد؛ همه اقلام را در خانه دارید!
+              {t.shoppingEmpty}
             </p>
           ) : (
             <>
               <p className="text-xs text-stone-500 mb-3">
-                {toPersianDigits(missing.length)} قلم ماده کمبود برای این غذا:
+                {formatDigits(missing.length, lang)} {t.shoppingMissingCount}
               </p>
               <ul className="space-y-2 mb-5 max-h-64 overflow-y-auto">
                 {missing.map((item) => {
@@ -100,7 +106,9 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
                       <button
                         type="button"
                         onClick={() => toggleItem(item)}
-                        className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl border text-sm transition-colors text-right ${
+                        className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl border text-sm transition-colors ${
+                          lang === 'fa' ? 'text-right' : 'text-left'
+                        } ${
                           isChecked
                             ? 'bg-stone-50 border-stone-200 text-stone-400 line-through'
                             : 'bg-white border-stone-200 text-stone-800 hover:border-orange-300'
@@ -115,7 +123,9 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
                         >
                           {isChecked && <Check className="w-3.5 h-3.5" />}
                         </span>
-                        <span className="font-medium">{item}</span>
+                        <span className="font-medium">
+                          {translateIngredient(item, lang)}
+                        </span>
                       </button>
                     </li>
                   );
@@ -134,12 +144,12 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
                 {copied ? (
                   <>
                     <Check className="w-4 h-4" />
-                    <span>لیست خرید کپی شد!</span>
+                    <span>{t.copiedList}</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-4 h-4" />
-                    <span>کپی کردن لیست خرید</span>
+                    <span>{t.copyList}</span>
                   </>
                 )}
               </button>
@@ -149,4 +159,4 @@ export const ShoppingList: React.FC<ShoppingListProps> = ({
       </div>
     </div>
   );
-};
+}

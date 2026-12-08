@@ -1,5 +1,6 @@
 export interface IngredientCategory {
-  title: string;
+  titleFa: string;
+  titleEn: string;
   items: string[];
 }
 
@@ -13,11 +14,15 @@ export const INITIAL_INGREDIENTS: string[] = [
   'رب',
   'مرغ',
   'گوشت چرخ‌کرده',
+  'گوشت خورشتی',
   'تن ماهی',
   'ماکارونی',
   'عدس',
   'لوبیا',
   'نخود',
+  'لپه',
+  'ماش',
+  'باقلا',
   'بادمجان',
   'کدو',
   'قارچ',
@@ -27,12 +32,14 @@ export const INITIAL_INGREDIENTS: string[] = [
   'کره',
   'روغن',
   'سبزی',
+  'اسفناج',
   'سیر',
   'هویج',
   'کلم',
   'خیار',
   'کاهو',
   'ذرت',
+  'فلفل دلمه‌ای',
   'سوسیس',
   'کالباس',
   'ماهی',
@@ -40,15 +47,19 @@ export const INITIAL_INGREDIENTS: string[] = [
   'جو',
   'کشک',
   'گردو',
+  'زرشک',
+  'آرد',
 ];
 
 export const INGREDIENT_CATEGORIES: IngredientCategory[] = [
   {
-    title: 'پروتئینی و لبنیات',
+    titleFa: 'پروتئینی و لبنیات',
+    titleEn: 'Proteins & Dairy',
     items: [
       'تخم‌مرغ',
       'مرغ',
       'گوشت چرخ‌کرده',
+      'گوشت خورشتی',
       'تن ماهی',
       'ماهی',
       'سوسیس',
@@ -60,30 +71,38 @@ export const INGREDIENT_CATEGORIES: IngredientCategory[] = [
     ],
   },
   {
-    title: 'غلات، حبوبات و پایه',
+    titleFa: 'غلات، حبوبات و پایه',
+    titleEn: 'Grains, Legumes & Pantry',
     items: [
       'برنج',
       'نان',
       'ماکارونی',
       'رشته',
       'جو',
+      'آرد',
       'عدس',
       'لوبیا',
       'نخود',
+      'لپه',
+      'ماش',
+      'باقلا',
       'روغن',
       'کره',
       'رب',
       'گردو',
+      'زرشک',
     ],
   },
   {
-    title: 'سبزیجات و صیفی‌جات',
+    titleFa: 'سبزیجات و صیفی‌جات',
+    titleEn: 'Vegetables & Herbs',
     items: [
       'سیب‌زمینی',
       'پیاز',
       'گوجه',
       'سیر',
       'سبزی',
+      'اسفناج',
       'بادمجان',
       'کدو',
       'قارچ',
@@ -92,6 +111,7 @@ export const INGREDIENT_CATEGORIES: IngredientCategory[] = [
       'خیار',
       'کاهو',
       'ذرت',
+      'فلفل دلمه‌ای',
     ],
   },
 ];

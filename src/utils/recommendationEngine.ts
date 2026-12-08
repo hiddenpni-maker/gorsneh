@@ -1,10 +1,12 @@
 import {
   BudgetLevel,
   FilterState,
+  Language,
   Recipe,
   ScoredRecipe,
   TimeOption,
 } from '../types/recipe';
+import { translateIngredient } from '../i18n/translations';
 
 const BUDGET_ORDER: Record<BudgetLevel, number> = {
   'خیلی اقتصادی': 1,
@@ -21,9 +23,17 @@ const TIME_LIMITS: Record<TimeOption, number | null> = {
   'مهم نیست': null,
 };
 
-export function toPersianDigits(input: string | number): string {
+export function formatDigits(
+  input: string | number,
+  lang: Language = 'fa'
+): string {
+  const str = String(input);
+  if (lang === 'en') {
+    const persianDigits = '۰۱۲۳۴۵۶۷۸۹';
+    return str.replace(/[۰-۹]/g, (d) => String(persianDigits.indexOf(d)));
+  }
   const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
-  return String(input).replace(/\d/g, (digit) => persianDigits[Number(digit)]);
+  return str.replace(/\d/g, (digit) => persianDigits[Number(digit)]);
 }
 
 function toEnglishDigits(input: string): string {
@@ -37,44 +47,42 @@ function toEnglishDigits(input: string): string {
 export function scaleIngredientAmount(
   amount: string,
   baseServings: number,
-  targetServings: number
+  targetServings: number,
+  lang: Language = 'fa'
 ): string {
   if (baseServings === targetServings || baseServings <= 0) {
-    return toPersianDigits(amount);
+    return formatDigits(amount, lang);
   }
 
   const ratio = targetServings / baseServings;
   const englishAmount = toEnglishDigits(amount);
 
-  // Handle fractions like 1/2
   const fractionMatch = englishAmount.match(/(\d+)\s*\/\s*(\d+)/);
   if (fractionMatch) {
     const num = Number(fractionMatch[1]);
     const den = Number(fractionMatch[2]);
     if (den !== 0) {
-      const scaled = Math.round(((num / den) * ratio) * 10) / 10;
+      const scaled = Math.round((num / den) * ratio * 10) / 10;
       const formatted = Number.isInteger(scaled)
         ? String(scaled)
-        : String(scaled).replace('.', '/');
-      return toPersianDigits(
-        englishAmount.replace(fractionMatch[0], formatted)
+        : String(scaled);
+      return formatDigits(
+        englishAmount.replace(fractionMatch[0], formatted),
+        lang
       );
     }
   }
 
-  // Scale numeric values in the string
   const scaledText = englishAmount.replace(/(\d+(?:\.\d+)?)/g, (match) => {
     const value = Number(match);
     if (Number.isNaN(value)) return match;
     const scaled = value * ratio;
     const rounded =
-      scaled < 1
-        ? Math.round(scaled * 4) / 4
-        : Math.round(scaled * 2) / 2;
+      scaled < 1 ? Math.round(scaled * 4) / 4 : Math.round(scaled * 2) / 2;
     return Number.isInteger(rounded) ? String(rounded) : String(rounded);
   });
 
-  return toPersianDigits(scaledText);
+  return formatDigits(scaledText, lang);
 }
 
 export function isTimeCompatible(
@@ -165,7 +173,8 @@ export function getRecommendedRecipes(
   recipes: Recipe[],
   selectedIngredients: string[],
   filters: FilterState,
-  limit = 7
+  limit = 12,
+  browseAll = false
 ): ScoredRecipe[] {
   const query = filters.searchQuery.trim().toLowerCase();
 
@@ -175,13 +184,19 @@ export function getRecommendedRecipes(
     if (filters.kidFriendlyOnly && !recipe.isKidFriendly) return false;
 
     if (query) {
-      const nameMatches = recipe.name.toLowerCase().includes(query);
-      const categoryMatches = recipe.category.toLowerCase().includes(query);
-      const ingredientMatches = [
+      const nameFa = recipe.name.toLowerCase().includes(query);
+      const nameEn = recipe.nameEn.toLowerCase().includes(query);
+      const catFa = recipe.category.toLowerCase().includes(query);
+      const catEn = recipe.categoryEn.toLowerCase().includes(query);
+      const ingMatch = [
         ...recipe.mainIngredients,
         ...recipe.optionalIngredients,
-      ].some((ing) => ing.toLowerCase().includes(query));
-      if (!nameMatches && !categoryMatches && !ingredientMatches) return false;
+      ].some(
+        (ing) =>
+          ing.toLowerCase().includes(query) ||
+          translateIngredient(ing, 'en').toLowerCase().includes(query)
+      );
+      if (!nameFa && !nameEn && !catFa && !catEn && !ingMatch) return false;
     }
 
     return true;
@@ -191,15 +206,11 @@ export function getRecommendedRecipes(
     scoreRecipe(recipe, selectedIngredients, filters)
   );
 
-  // Filter out completely irrelevant dishes when user has selected ingredients and no search query
   const relevant =
-    selectedIngredients.length > 0 && !query
+    !browseAll && selectedIngredients.length > 0 && !query
       ? scored.filter((item) => item.availableIngredients.length > 0)
       : scored;
 
-  // Also ensure time/budget strictness only excludes if user has zero match AND doesn't fit?
-  // Wait: the prompt says: if time/budget is compatible, +3 points; if >50% main ingredients missing, push lower.
-  // And if no suitable food is found (e.g. strict tag filters + search, or 0 ingredient overlap), show empty state.
   relevant.sort((a, b) => {
     if (filters.sortBy === 'fastest') {
       if (a.timeMinutes !== b.timeMinutes) return a.timeMinutes - b.timeMinutes;
@@ -211,8 +222,17 @@ export function getRecommendedRecipes(
       if (budgetDiff !== 0) return budgetDiff;
       return b.score - a.score;
     }
+    if (filters.sortBy === 'lowest_cal') {
+      const aCal = Math.round(
+        (a.nutritionPer100g.calories * a.servingWeightGrams) / 100
+      );
+      const bCal = Math.round(
+        (b.nutritionPer100g.calories * b.servingWeightGrams) / 100
+      );
+      if (aCal !== bCal) return aCal - bCal;
+      return b.score - a.score;
+    }
 
-    // Default: best_match — demote recipes with <= 50% main ingredients
     if (a.hasMajorityMain !== b.hasMajorityMain) {
       return a.hasMajorityMain ? -1 : 1;
     }
@@ -220,7 +240,7 @@ export function getRecommendedRecipes(
     return b.matchPercentage - a.matchPercentage;
   });
 
-  return relevant.slice(0, limit);
+  return browseAll ? relevant : relevant.slice(0, limit);
 }
 
 export function pickRandomRecipe(
@@ -232,10 +252,11 @@ export function pickRandomRecipe(
     recipes,
     selectedIngredients,
     filters,
-    recipes.length
+    recipes.length,
+    selectedIngredients.length === 0
   );
   if (candidates.length === 0) return null;
-  const topPool = candidates.slice(0, Math.min(10, candidates.length));
+  const topPool = candidates.slice(0, Math.min(15, candidates.length));
   const randomIndex = Math.floor(Math.random() * topPool.length);
   return topPool[randomIndex];
 }

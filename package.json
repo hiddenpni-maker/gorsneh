@@ -1,8 +1,8 @@
 {
   "name": "gorsneh",
   "private": true,
-  "version": "1.0.0",
-  "description": "گرسنه - با چیزایی که داری، غذا پیدا کن",
+  "version": "2.0.0",
+  "description": "گرسنه - با چیزایی که داری، غذا پیدا کن | Gorsneh Persian Recipe & Nutrition App",
   "homepage": "https://hiddenpni-maker.github.io/gorsneh",
   "repository": {
     "type": "git",
@@ -29,4 +29,3 @@
     "typescript": "^5.6.3"
   }
 }
-

@@ -8,16 +8,26 @@ import { RecipeModal } from './components/RecipeModal';
 import { ShoppingList } from './components/ShoppingList';
 import { FavoritesPage } from './components/FavoritesPage';
 import { AboutPage } from './components/AboutPage';
+import { DailyTipBanner, DailyTipsPage } from './components/DailyTipsSection';
 import { recipesData } from './data/recipesData';
 import {
+  formatDigits,
   getRecommendedRecipes,
   pickRandomRecipe,
   scoreRecipe,
-  toPersianDigits,
 } from './utils/recommendationEngine';
-import { FilterState, PageView, ScoredRecipe } from './types/recipe';
+import {
+  FilterState,
+  Language,
+  PageView,
+  ScoredRecipe,
+  ThemeMode,
+} from './types/recipe';
+import { UI_TEXT } from './i18n/translations';
 
 const FAVORITES_STORAGE_KEY = 'gorsneh_favorite_recipe_ids';
+const LANG_STORAGE_KEY = 'gorsneh_lang';
+const THEME_STORAGE_KEY = 'gorsneh_theme';
 
 const DEFAULT_FILTERS: FilterState = {
   selectedTime: 'مهم نیست',
@@ -45,6 +55,25 @@ export function App() {
   const [selectedIngredients, setSelectedIngredients] = useState<string[]>([]);
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [hasSearched, setHasSearched] = useState(false);
+  const [browseAllMode, setBrowseAllMode] = useState(false);
+
+  const [lang, setLang] = useState<Language>(() => {
+    try {
+      const saved = localStorage.getItem(LANG_STORAGE_KEY);
+      return saved === 'en' ? 'en' : 'fa';
+    } catch {
+      return 'fa';
+    }
+  });
+
+  const [theme, setTheme] = useState<ThemeMode>(() => {
+    try {
+      const saved = localStorage.getItem(THEME_STORAGE_KEY);
+      return saved === 'modern' ? 'modern' : 'traditional';
+    } catch {
+      return 'traditional';
+    }
+  });
 
   const [favoriteIds, setFavoriteIds] = useState<number[]>(() => {
     try {
@@ -63,12 +92,37 @@ export function App() {
     useState<ScoredRecipe | null>(null);
 
   useEffect(() => {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+    document.title =
+      lang === 'fa'
+        ? 'گرسنه | با چیزایی که داری، غذا پیدا کن'
+        : 'Gorsneh | Cook Persian & Everyday Meals With What You Have';
+    try {
+      localStorage.setItem(LANG_STORAGE_KEY, lang);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [lang]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
+
+  useEffect(() => {
     try {
       localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(favoriteIds));
     } catch {
-      // Ignore storage quota errors
+      // Ignore storage errors
     }
   }, [favoriteIds]);
+
+  const t = UI_TEXT[lang];
+  const isTraditional = theme === 'traditional';
 
   const handleToggleIngredient = (ingredient: string) => {
     setSelectedIngredients((prev) =>
@@ -90,12 +144,25 @@ export function App() {
     );
   };
 
+  const scrollToResults = () => {
+    setTimeout(() => {
+      const resultsEl = document.getElementById('results-section');
+      if (resultsEl) {
+        resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 50);
+  };
+
   const handleSuggest = () => {
+    setBrowseAllMode(false);
     setHasSearched(true);
-    const resultsEl = document.getElementById('results-section');
-    if (resultsEl) {
-      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToResults();
+  };
+
+  const handleBrowseAll = () => {
+    setBrowseAllMode(true);
+    setHasSearched(true);
+    scrollToResults();
   };
 
   const handleRandomPick = () => {
@@ -116,9 +183,10 @@ export function App() {
       recipesData,
       selectedIngredients,
       filters,
-      7
+      12,
+      browseAllMode
     );
-  }, [hasSearched, selectedIngredients, filters]);
+  }, [hasSearched, selectedIngredients, filters, browseAllMode]);
 
   const favoriteRecipes = useMemo(() => {
     const favSet = new Set(favoriteIds);
@@ -137,41 +205,66 @@ export function App() {
     recommendedRecipes.length === 0;
 
   return (
-    <div className="min-h-screen flex flex-col bg-stone-50 text-stone-800">
+    <div
+      className={`min-h-screen flex flex-col text-stone-800 ${
+        isTraditional ? 'persian-tile-bg' : 'bg-stone-50'
+      }`}
+    >
       <Header
         currentPage={currentPage}
         onNavigate={setCurrentPage}
         favoritesCount={favoriteIds.length}
+        lang={lang}
+        onToggleLang={() => setLang((l) => (l === 'fa' ? 'en' : 'fa'))}
+        theme={theme}
+        onToggleTheme={() =>
+          setTheme((tm) => (tm === 'traditional' ? 'modern' : 'traditional'))
+        }
       />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
         {currentPage === 'home' && (
           <div className="space-y-6">
             {/* Hero Intro */}
-            <section className="bg-gradient-to-l from-emerald-700 to-emerald-600 rounded-3xl p-6 sm:p-8 text-white shadow-md">
+            <section
+              className={`rounded-3xl p-6 sm:p-8 text-white shadow-md ${
+                isTraditional
+                  ? 'persian-hero-pattern border border-[#d9822b]/45'
+                  : 'bg-gradient-to-l from-emerald-700 to-emerald-600'
+              }`}
+            >
               <div className="max-w-2xl space-y-2.5">
                 <div className="inline-flex items-center gap-1.5 text-xs font-semibold bg-white/15 px-3 py-1 rounded-full">
-                  <Sparkles className="w-3.5 h-3.5" />
-                  <span>پیشنهاد سریع با دیتابیس ۵۲ غذای ایرانی</span>
+                  <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+                  <span>
+                    {t.heroBadge} ({formatDigits(recipesData.length, lang)}{' '}
+                    {t.dishesCount})
+                  </span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-extrabold">
-                  امروز چی بپزم؟
+                  {t.heroTitle}
                 </h2>
-                <p className="text-sm sm:text-base text-emerald-50 leading-relaxed">
-                  نمی‌دونی چی بپزی؟ مواد خونه، بودجه و زمانت رو انتخاب کن تا چند
-                  غذای مناسب بهت پیشنهاد بدیم.
+                <p className="text-sm sm:text-base text-white/90 leading-relaxed">
+                  {t.heroSubtitle}
                 </p>
               </div>
             </section>
+
+            {/* Daily Tip Highlight Banner */}
+            <DailyTipBanner
+              lang={lang}
+              theme={theme}
+              onOpenTipsPage={() => setCurrentPage('tips')}
+            />
 
             {/* Ingredient Selector */}
             <IngredientSelector
               selectedIngredients={selectedIngredients}
               onToggleIngredient={handleToggleIngredient}
               onClearAll={() => setSelectedIngredients([])}
-              onSelectQuickStaples={() =>
-                setSelectedIngredients(QUICK_STAPLES)
-              }
+              onSelectQuickStaples={() => setSelectedIngredients(QUICK_STAPLES)}
+              lang={lang}
+              theme={theme}
             />
 
             {/* Filters & CTA */}
@@ -180,21 +273,29 @@ export function App() {
               onChangeFilters={handleChangeFilters}
               onSuggest={handleSuggest}
               onRandomPick={handleRandomPick}
+              onBrowseAll={handleBrowseAll}
+              lang={lang}
+              theme={theme}
             />
 
             {/* Results Section */}
             <section id="results-section" className="pt-2">
               {showEmptyPrompt && (
                 <div className="bg-white rounded-2xl border border-dashed border-stone-300 p-8 sm:p-10 text-center space-y-2">
-                  <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto mb-2">
+                  <div
+                    className={`w-12 h-12 rounded-2xl flex items-center justify-center mx-auto mb-2 ${
+                      isTraditional
+                        ? 'bg-[#e6f4f4] text-[#0d6e6e]'
+                        : 'bg-emerald-50 text-emerald-600'
+                    }`}
+                  >
                     <Utensils className="w-6 h-6" />
                   </div>
                   <p className="text-sm sm:text-base font-bold text-stone-800">
-                    برای شروع چند ماده غذایی که توی خونه داری رو انتخاب کن.
+                    {t.emptyPromptTitle}
                   </p>
                   <p className="text-xs text-stone-500">
-                    بعد زمان و بودجه رو مشخص کن و دکمه «غذا پیشنهاد بده» رو
-                    بزن.
+                    {t.emptyPromptSubtitle}
                   </p>
                 </div>
               )}
@@ -205,12 +306,10 @@ export function App() {
                     <SearchX className="w-6 h-6" />
                   </div>
                   <p className="text-sm sm:text-base font-bold text-stone-800">
-                    با این ترکیب چیزی پیدا نکردیم. چند ماده دیگه انتخاب کن یا
-                    زمان و بودجه رو تغییر بده.
+                    {t.noResultsTitle}
                   </p>
                   <p className="text-xs text-stone-500">
-                    فعلاً غذایی با این شرایط پیدا نکردیم. چند ماده بیشتر انتخاب
-                    کن یا زمان پخت رو تغییر بده.
+                    {t.noResultsSubtitle}
                   </p>
                 </div>
               )}
@@ -219,11 +318,12 @@ export function App() {
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-lg font-extrabold text-stone-900">
-                      پیشنهادهای گرسنه برای شما (
-                      {toPersianDigits(recommendedRecipes.length)} غذا)
+                      {t.resultsHeading} (
+                      {formatDigits(recommendedRecipes.length, lang)}{' '}
+                      {t.dishesCount})
                     </h3>
                     <span className="text-xs text-stone-500">
-                      مرتب‌شده بر اساس امتیاز تطابق، زمان و بودجه
+                      {t.resultsSubtext}
                     </span>
                   </div>
 
@@ -236,6 +336,8 @@ export function App() {
                         onToggleFavorite={handleToggleFavorite}
                         onOpenModal={setActiveModalRecipe}
                         onOpenShoppingList={setShoppingListRecipe}
+                        lang={lang}
+                        theme={theme}
                       />
                     ))}
                   </div>
@@ -245,6 +347,14 @@ export function App() {
           </div>
         )}
 
+        {currentPage === 'tips' && (
+          <DailyTipsPage
+            lang={lang}
+            theme={theme}
+            onBackHome={() => setCurrentPage('home')}
+          />
+        )}
+
         {currentPage === 'favorites' && (
           <FavoritesPage
             favoriteRecipes={favoriteRecipes}
@@ -252,16 +362,28 @@ export function App() {
             onOpenModal={setActiveModalRecipe}
             onOpenShoppingList={setShoppingListRecipe}
             onBackHome={() => setCurrentPage('home')}
+            lang={lang}
+            theme={theme}
           />
         )}
 
         {currentPage === 'about' && (
-          <AboutPage onBackHome={() => setCurrentPage('home')} />
+          <AboutPage
+            onBackHome={() => setCurrentPage('home')}
+            lang={lang}
+            theme={theme}
+          />
         )}
       </main>
 
-      <footer className="border-t border-stone-200 bg-white py-4 text-center text-xs text-stone-500">
-        گرسنه — با چیزایی که داری، غذا پیدا کن
+      <footer
+        className={`border-t py-4 text-center text-xs text-stone-500 ${
+          isTraditional
+            ? 'bg-[#fbf7ef] border-[#d9822b]/30'
+            : 'bg-white border-stone-200'
+        }`}
+      >
+        {t.footerText}
       </footer>
 
       {/* Recipe Details Modal */}
@@ -274,16 +396,18 @@ export function App() {
         onClose={() => setActiveModalRecipe(null)}
         onToggleFavorite={handleToggleFavorite}
         onOpenShoppingList={setShoppingListRecipe}
+        lang={lang}
+        theme={theme}
       />
 
       {/* Shopping List Modal */}
       <ShoppingList
         recipe={shoppingListRecipe}
         onClose={() => setShoppingListRecipe(null)}
+        lang={lang}
       />
     </div>
   );
 }
 
 export default App;
-
