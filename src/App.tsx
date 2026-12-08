@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Sparkles, SearchX, Utensils } from 'lucide-react';
 import { Header } from './components/Header';
 import { IngredientSelector } from './components/IngredientSelector';
@@ -286,3 +286,4 @@ export function App() {
 }
 
 export default App;
+
