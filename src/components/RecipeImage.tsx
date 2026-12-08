@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react';
+import { UtensilsCrossed } from 'lucide-react';
 import { Recipe, ThemeMode } from '../types/recipe';
-import { getDishPhotoUrl } from '../data/dishPhotos';
+import {
+  getImmediateExactPhoto,
+  resolveExactDishPhoto,
+} from '../data/dishPhotos';
 
 interface RecipeImageProps {
   recipe: Recipe;
@@ -15,18 +19,46 @@ export function RecipeImage({
   className = '',
   compact = false,
 }: RecipeImageProps) {
+  const [photoUrl, setPhotoUrl] = useState<string | null | undefined>(() =>
+    getImmediateExactPhoto(recipe)
+  );
   const [imgFailed, setImgFailed] = useState(false);
-  const photoUrl = getDishPhotoUrl(recipe);
 
   useEffect(() => {
+    let cancelled = false;
     setImgFailed(false);
-  }, [recipe.id, photoUrl]);
+    const immediate = getImmediateExactPhoto(recipe);
+    setPhotoUrl(immediate);
 
-  const [primary, secondary, garnish] = recipe.visualPalette;
+    if (immediate === undefined) {
+      resolveExactDishPhoto(recipe).then((resolved) => {
+        if (!cancelled) {
+          setPhotoUrl(resolved);
+        }
+      });
+    }
+
+    return () => {
+      cancelled = true;
+    };
+  }, [recipe]);
+
+  const [primary, secondary] = recipe.visualPalette;
   const isTraditional = theme === 'traditional';
-  const uid = `dish-${recipe.id}-${compact ? 'sm' : 'lg'}`;
 
-  if (!imgFailed) {
+  // Loading shimmer while fetching exact Wikipedia photo
+  if (photoUrl === undefined) {
+    return (
+      <div
+        className={`relative overflow-hidden select-none animate-pulse ${
+          isTraditional ? 'bg-[#124e56]/80' : 'bg-stone-200'
+        } ${className}`}
+      />
+    );
+  }
+
+  // Exact verified real dish photograph
+  if (photoUrl && !imgFailed) {
     return (
       <div
         className={`relative overflow-hidden select-none bg-stone-200 ${
@@ -47,63 +79,47 @@ export function RecipeImage({
     );
   }
 
+  // Honest culinary fallback card (NEVER shows a wrong dish's photograph!)
   return (
     <div
-      className={`relative overflow-hidden select-none ${
-        isTraditional
-          ? 'bg-gradient-to-br from-[#0d5c63] via-[#134e5e] to-[#1b3a5c]'
-          : 'bg-gradient-to-br from-stone-100 via-stone-50 to-emerald-50/70'
-      } ${className}`}
+      className={`relative overflow-hidden select-none flex flex-col items-center justify-center text-center px-4 ${className}`}
+      style={{
+        background: isTraditional
+          ? `linear-gradient(135deg, #0d5c63 0%, ${primary} 100%)`
+          : `linear-gradient(135deg, ${primary} 0%, ${secondary} 100%)`,
+      }}
     >
-      <svg
-        viewBox="0 0 320 180"
-        className="w-full h-full object-cover block"
-        role="img"
-        aria-label={recipe.name}
-      >
-        <defs>
-          <radialGradient id={`${uid}-bg`} cx="50%" cy="45%" r="65%">
-            <stop
-              offset="0%"
-              stopColor={isTraditional ? '#1a6b72' : '#ffffff'}
-              stopOpacity="0.9"
-            />
-            <stop
-              offset="100%"
-              stopColor={isTraditional ? '#0d3b4c' : '#e7e5e4'}
-              stopOpacity="0.95"
-            />
-          </radialGradient>
-          <radialGradient id={`${uid}-food`} cx="40%" cy="35%" r="65%">
-            <stop offset="0%" stopColor={secondary} />
-            <stop offset="100%" stopColor={primary} />
-          </radialGradient>
-        </defs>
+      {/* Subtle decorative pattern */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-15"
+        style={{
+          backgroundImage:
+            'radial-gradient(circle at 20% 25%, #ffffff 1.5px, transparent 1.5px), radial-gradient(circle at 80% 75%, #ffffff 1.5px, transparent 1.5px)',
+          backgroundSize: '24px 24px',
+        }}
+      />
+      <div className="pointer-events-none absolute inset-0 bg-black/25" />
 
-        <rect width="320" height="180" fill={`url(#${uid}-bg)`} />
-
-        {isTraditional && (
-          <g opacity="0.22" stroke="#f6d399" fill="none" strokeWidth="1.2">
-            <path d="M0 0 L48 0 L0 48 Z" />
-            <path d="M320 0 L272 0 L320 48 Z" />
-            <path d="M0 180 L48 180 L0 132 Z" />
-            <path d="M320 180 L272 180 L320 132 Z" />
-            <circle cx="160" cy="92" r="76" strokeDasharray="4 4" />
-          </g>
+      <div className="relative z-10 flex flex-col items-center gap-1.5">
+        <div className="w-11 h-11 rounded-2xl bg-white/15 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white shadow-sm">
+          <UtensilsCrossed className="w-5 h-5" />
+        </div>
+        {!compact && (
+          <span className="text-xs font-bold text-white/95 drop-shadow-sm">
+            {recipe.name}
+          </span>
         )}
-
-        <circle
-          cx="160"
-          cy="92"
-          r="64"
-          fill={isTraditional ? '#fdf8ee' : '#ffffff'}
-          stroke={isTraditional ? '#d9822b' : '#e7e5e4'}
-          strokeWidth={isTraditional ? '3' : '2'}
-        />
-        <circle cx="160" cy="92" r="46" fill={`url(#${uid}-food)`} />
-        <circle cx="148" cy="86" r="6" fill={garnish} opacity="0.9" />
-        <circle cx="170" cy="98" r="5" fill={garnish} opacity="0.9" />
-      </svg>
+        <div className="flex flex-wrap items-center justify-center gap-1 max-w-[230px]">
+          {recipe.mainIngredients.slice(0, 3).map((ing) => (
+            <span
+              key={ing}
+              className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/30 text-white/95 backdrop-blur-sm border border-white/15"
+            >
+              {ing}
+            </span>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }

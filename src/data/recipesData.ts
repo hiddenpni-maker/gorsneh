@@ -10108,5 +10108,3239 @@ export const recipesData: Recipe[] = [
     "isVegetarian": true,
     "isStudentFriendly": true,
     "isKidFriendly": false
+  },
+  {
+    "id": 104,
+    "name": "باقلا قاتق گیلانی",
+    "nameEn": "Baghala Ghatogh (Gilan Fava Bean & Dill Stew)",
+    "category": "محلی گیلان",
+    "categoryEn": "Gilan Regional",
+    "mainIngredients": [
+      "باقلا",
+      "تخم‌مرغ",
+      "سبزی",
+      "سیر",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "کره",
+      "برنج"
+    ],
+    "timeMinutes": 50,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "budgetLevel": "اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه خورشت (۹۰ گرم)",
+      "labelEn": "1 Ladle (90g)",
+      "grams": 90
+    },
+    "nutritionPer100g": {
+      "calories": 133,
+      "protein": 7.8,
+      "carbs": 11.5,
+      "fat": 6.2,
+      "fiber": 3.8
+    },
+    "ingredients": [
+      {
+        "name": "باقلا کشاورزی (پاچ باقلا)",
+        "nameEn": "Peeled lima/fava beans",
+        "amount": "۱.۵ پیمانه",
+        "amountEn": "1.5 cups"
+      },
+      {
+        "name": "شوید تازه یا خشک",
+        "nameEn": "Fresh or dried dill",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "تخم‌مرغ",
+        "nameEn": "Eggs",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "سیر خردشده",
+        "nameEn": "Minced garlic",
+        "amount": "۴ حبه",
+        "amountEn": "4 cloves"
+      },
+      {
+        "name": "کره یا روغن",
+        "nameEn": "Butter or oil",
+        "amount": "۲ قاشق غذاخوری",
+        "amountEn": "2 tbsp"
+      }
+    ],
+    "steps": [
+      "سیر خردشده را با کره و زردچوبه روی شعله ملایم تفت دهید تا عطر آن بلند شود.",
+      "باقلاهای پوست‌کنده و شوید را اضافه کنید و ۲ دقیقه به آرامی تفت دهید تا باقلا له نشود.",
+      "۲ لیوان آب جوش اضافه کنید و با حرارت ملایم ۲۵ دقیقه بپزید تا باقلا نرم و خورشت جا بیفتد.",
+      "در ۵ دقیقه آخر تخم‌مرغ‌ها را بدون هم زدن روی خورشت بشکنید و در قابلمه را ببندید تا ببندند."
+    ],
+    "stepsEn": [
+      "Sauté minced garlic in butter and turmeric over low heat until fragrant.",
+      "Add peeled fava/lima beans and dill; gently stir for 2 minutes without breaking the beans.",
+      "Pour in 2 cups boiling water and simmer gently for 25 minutes until tender and thickened.",
+      "Crack eggs directly on top without stirring, cover, and poach for 5 minutes until set."
+    ],
+    "chefNote": "اصلاً باقلا قاتق را زیاد هم نزنید؛ تکان دادن قابلمه باعث می‌شود دانه‌های باقلا سالم و مجلسی بمانند.",
+    "chefNoteEn": "Avoid stirring vigorously—gently swirl the pot so the beans stay whole.",
+    "economicTip": "استفاده از باقلا خشک خیس‌خورده هزینه این خورشت اصیل را بسیار کاهش می‌دهد.",
+    "economicTipEn": "Soaked dried lima beans keep this authentic dish very budget-friendly.",
+    "substitutes": [
+      "به‌جای شوید تازه می‌توان از ۲ قاشق شوید خشک استفاده کرد."
+    ],
+    "substitutesEn": [
+      "Substitute 2 tbsp dried dill if fresh dill is unavailable."
+    ],
+    "visualPalette": [
+      "#2e6f40",
+      "#d4af37",
+      "#fef3c7"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 105,
+    "name": "ترش‌تره گیلانی",
+    "nameEn": "Torsh Tareh (Gilan Sour Herb & Garlic Stew)",
+    "category": "محلی گیلان",
+    "categoryEn": "Gilan Regional",
+    "mainIngredients": [
+      "سبزی",
+      "اسفناج",
+      "سیر",
+      "تخم‌مرغ",
+      "آرد",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج"
+    ],
+    "timeMinutes": 55,
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 250,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۰ گرم)",
+      "labelEn": "1 Ladle (90g)",
+      "grams": 90
+    },
+    "nutritionPer100g": {
+      "calories": 106,
+      "protein": 5.5,
+      "carbs": 8.0,
+      "fat": 5.8,
+      "fiber": 3.2
+    },
+    "ingredients": [
+      {
+        "name": "سبزی معطر و اسفناج خردشده",
+        "nameEn": "Chopped herbs & spinach",
+        "amount": "۴۰۰ گرم",
+        "amountEn": "400 g"
+      },
+      {
+        "name": "سیر له‌شده",
+        "nameEn": "Crushed garlic",
+        "amount": "۵ حبه",
+        "amountEn": "5 cloves"
+      },
+      {
+        "name": "تخم‌مرغ",
+        "nameEn": "Eggs",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "آرد برنج یا گندم",
+        "nameEn": "Rice or wheat flour",
+        "amount": "۱.۵ قاشق غذاخوری",
+        "amountEn": "1.5 tbsp"
+      },
+      {
+        "name": "آبغوره یا آب‌نارنج",
+        "nameEn": "Verjuice or sour orange juice",
+        "amount": "۴ قاشق غذاخوری",
+        "amountEn": "4 tbsp"
+      }
+    ],
+    "steps": [
+      "سبزی و اسفناج خردشده را با نصف لیوان آب بپزید تا کاملاً نرم شود.",
+      "آرد را در کمی آب سرد حل کرده و به سبزی اضافه کنید تا خورشت لعاب بیندازد.",
+      "در تابه‌ای جدا سیر و زردچوبه را سرخ کنید و تخم‌مرغ‌ها را در آن هم بزنید و بپزید.",
+      "مخلوط سیر و تخم‌مرغ و آب‌نارنج را به خورشت اضافه کنید و ۱۰ دقیقه با شعله ملایم جا بیندازید."
+    ],
+    "stepsEn": [
+      "Simmer chopped herbs and spinach in half a cup of water until completely tender.",
+      "Dissolve flour in cold water and stir into the greens to thicken the stew.",
+      "Sauté garlic and turmeric in a separate pan, then scramble in the eggs.",
+      "Fold the garlic-egg mixture and sour orange juice into the stew; simmer 10 minutes."
+    ],
+    "chefNote": "ترش‌تره اصیل با آب‌نارنج تازه شمال و کنار کته دودی و ماهی شور طعمی بی‌نظیر دارد.",
+    "chefNoteEn": "Fresh sour orange juice (narenj) gives Torsh Tareh its signature northern brightness.",
+    "economicTip": "یکی از ارزان‌ترین و مقوی‌ترین خورشت‌های گیاهی ایران بدون نیاز به گوشت.",
+    "economicTipEn": "One of Iran's most affordable, iron-rich vegetarian stews.",
+    "substitutes": [
+      "به‌جای آب‌نارنج از آبغوره یا آب‌لیموی تازه استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use verjuice or fresh lime juice instead of sour orange juice."
+    ],
+    "visualPalette": [
+      "#1e5631",
+      "#4c9a2a",
+      "#facc15"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 106,
+    "name": "اناربیج گیلانی",
+    "nameEn": "Anarbij (Gilan Walnut, Herb & Meatball Stew)",
+    "category": "محلی گیلان",
+    "categoryEn": "Gilan Regional",
+    "mainIngredients": [
+      "گوشت چرخ‌کرده",
+      "گردو",
+      "سبزی",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج"
+    ],
+    "timeMinutes": 100,
+    "prepMinutes": 25,
+    "cookMinutes": 75,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 280,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۵ گرم)",
+      "labelEn": "1 Ladle (95g)",
+      "grams": 95
+    },
+    "nutritionPer100g": {
+      "calories": 222,
+      "protein": 11.2,
+      "carbs": 7.5,
+      "fat": 16.4,
+      "fiber": 2.4
+    },
+    "ingredients": [
+      {
+        "name": "گوشت چرخ‌کرده",
+        "nameEn": "Ground beef/lamb",
+        "amount": "۳۰۰ گرم",
+        "amountEn": "300 g"
+      },
+      {
+        "name": "مغز گردوی آسیاب‌شده",
+        "nameEn": "Finely ground walnuts",
+        "amount": "۱۵۰ گرم",
+        "amountEn": "150 g"
+      },
+      {
+        "name": "سبزی معطر خردشده",
+        "nameEn": "Chopped fragrant herbs",
+        "amount": "۲۵۰ گرم",
+        "amountEn": "250 g"
+      },
+      {
+        "name": "رب انار ملس",
+        "nameEn": "Pomegranate molasses",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "پیاز رنده‌شده",
+        "nameEn": "Grated onion",
+        "amount": "۱ عدد",
+        "amountEn": "1"
+      }
+    ],
+    "steps": [
+      "گردوی آسیاب‌شده را با آب سرد بگذارید ۴۵ دقیقه روی حرارت خیلی ملایم بپزد تا به روغن بیفتد.",
+      "سبزی خردشده را جداگانه تفت دهید و همراه با رب انار به قابلمه گردو اضافه کنید.",
+      "گوشت چرخ‌کرده را با پیاز رنده‌شده و ادویه ورز دهید و به شکل کوفته‌ریزه قل‌قلی کنید.",
+      "کوفته‌ریزه‌ها را در خورشت بیندازید و ۲۵ دقیقه با حرارت کم بپزید تا کاملاً جا بیفتد."
+    ],
+    "stepsEn": [
+      "Simmer finely ground walnuts in cold water over very low heat for 45 minutes until oils release.",
+      "Sauté chopped herbs separately and stir them into the walnuts with pomegranate molasses.",
+      "Knead ground meat with grated onion and spices; roll into bite-sized meatballs.",
+      "Drop meatballs gently into the simmering stew and cook 25 minutes until rich and thick."
+    ],
+    "chefNote": "اضافه کردن دو تکه یخ به قابلمه گردو در اواسط پخت باعث می‌شود گردو روغن بیشتری پس بدهد.",
+    "chefNoteEn": "Dropping two ice cubes into the walnut pot mid-simmer shocks the walnuts into releasing more oil.",
+    "economicTip": "می‌توانید نیمی از گوشت را با سویا یا قارچ ریزشده جایگزین کنید تا اقتصادی‌تر شود.",
+    "economicTipEn": "Replace half the ground meat with finely chopped mushrooms to cut cost.",
+    "substitutes": [
+      "اگر سبزی شمالی (چوچاق و خالواش) ندارید، ترکیب جعفری، گشنیز، نعناع و تره عالی است."
+    ],
+    "substitutesEn": [
+      "Use parsley, cilantro, mint, and chives if northern herbs are unavailable."
+    ],
+    "visualPalette": [
+      "#3d1c1a",
+      "#2f4f2f",
+      "#9b1c1c"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 107,
+    "name": "کباب ترش گیلانی",
+    "nameEn": "Kabab Torsh (Gilan Pomegranate & Walnut Marinated Kebab)",
+    "category": "محلی گیلان",
+    "categoryEn": "Gilan Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "گردو",
+      "پیاز",
+      "سیر",
+      "سبزی"
+    ],
+    "optionalIngredients": [
+      "روغن",
+      "برنج"
+    ],
+    "timeMinutes": 50,
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 2,
+    "servingWeightGrams": 220,
+    "customUnit": {
+      "id": "skewer",
+      "labelFa": "هر سیخ (۱۱۰ گرم)",
+      "labelEn": "1 Skewer (110g)",
+      "grams": 110
+    },
+    "nutritionPer100g": {
+      "calories": 223,
+      "protein": 19.5,
+      "carbs": 5.2,
+      "fat": 13.8,
+      "fiber": 1.4
+    },
+    "ingredients": [
+      {
+        "name": "گوشت راسته یا خورشتی تکه‌ای",
+        "nameEn": "Tender beef/lamb cubes",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "گردوی آسیاب‌شده",
+        "nameEn": "Ground walnuts",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "رب انار ترش یا ملس",
+        "nameEn": "Pomegranate molasses",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "سیر و پیاز رنده‌شده",
+        "nameEn": "Grated garlic & onion",
+        "amount": "۱ پیاز و ۳ حبه سیر",
+        "amountEn": "1 onion & 3 cloves"
+      },
+      {
+        "name": "سبزی معطر ساطوری",
+        "nameEn": "Finely chopped herbs",
+        "amount": "۲ قاشق غذاخوری",
+        "amountEn": "2 tbsp"
+      }
+    ],
+    "steps": [
+      "گوشت را به مکعب‌های هم‌اندازه خرد کنید و با پیاز رنده‌شده مخلوط کنید.",
+      "گردوی ساییده، رب انار، سیر له‌شده و سبزی معطر را به گوشت اضافه کرده و ۴ تا ۱۲ ساعت در یخچال استراحت دهید.",
+      "تکه‌های گوشت را روی تابه چدنی داغ یا سیخ روی ذغال با حرارت متوسط کباب کنید تا آبدار بماند.",
+      "در لحظه آخر نمک بپاشید و با کته یا نان گرم سرو کنید."
+    ],
+    "stepsEn": [
+      "Cut beef into uniform cubes and toss with grated onion.",
+      "Mix in ground walnuts, pomegranate molasses, crushed garlic, and herbs; marinate 4–12 hours.",
+      "Grill on skewers or sear in a hot cast-iron pan over medium heat so the walnut coating doesn't burn.",
+      "Season with salt right at the end and serve hot with rice or flatbread."
+    ],
+    "chefNote": "نمک را فقط در لحظه پخت بزنید تا گوشت سفت نشود و شعله را ملایم نگه دارید تا گردو نسوزد.",
+    "chefNoteEn": "Salt only right before cooking to keep the meat tender, and avoid scorching the walnut marinade.",
+    "economicTip": "می‌توانید این مرینیت فوق‌العاده را با سینه مرغ (جوجه ترش) با نصف هزینه درست کنید.",
+    "economicTipEn": "Use chicken breast with the exact same marinade for a budget-friendly Joojeh Torsh.",
+    "substitutes": [
+      "به‌جای گوشت گوساله می‌توانید از فیله مرغ استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Substitute chicken tenders for beef for a quicker, cheaper meal."
+    ],
+    "visualPalette": [
+      "#5c2018",
+      "#8b3a2b",
+      "#4a7c59"
+    ],
+    "dishStyle": "kebab",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 108,
+    "name": "آغوز مسما مازندرانی",
+    "nameEn": "Aghooz Mosamma (Mazandaran Walnut & Pomegranate Chicken)",
+    "category": "محلی مازندران",
+    "categoryEn": "Mazandaran Regional",
+    "mainIngredients": [
+      "مرغ",
+      "گردو",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج",
+      "سیر"
+    ],
+    "timeMinutes": 85,
+    "prepMinutes": 20,
+    "cookMinutes": 65,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 270,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۵ گرم)",
+      "labelEn": "1 Ladle (95g)",
+      "grams": 95
+    },
+    "nutritionPer100g": {
+      "calories": 209,
+      "protein": 13.5,
+      "carbs": 6.8,
+      "fat": 14.2,
+      "fiber": 1.8
+    },
+    "ingredients": [
+      {
+        "name": "تکه‌های مرغ",
+        "nameEn": "Chicken pieces",
+        "amount": "۵۰۰ گرم",
+        "amountEn": "500 g"
+      },
+      {
+        "name": "مغز گردوی ساییده",
+        "nameEn": "Ground walnuts",
+        "amount": "۱۲۰ گرم",
+        "amountEn": "120 g"
+      },
+      {
+        "name": "رب انار و رب آلوچه",
+        "nameEn": "Pomegranate & sour plum paste",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "پیاز نگینی",
+        "nameEn": "Diced onion",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "زعفران و ادویه",
+        "nameEn": "Saffron & spices",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "پیاز را تفت دهید و تکه‌های مرغ را با زردچوبه و فلفل دو طرف سرخ کنید.",
+      "گردوی ساییده را جداگانه با کمی آب بپزید تا روغن بیندازد.",
+      "مرغ سرخ‌شده، رب انار، زعفران و کمی آب را به قابلمه اضافه کنید.",
+      "۴۵ دقیقه روی شعله ملایم بپزید تا سس غلیظ و تیره شود و مرغ کاملاً مزه‌دار گردد."
+    ],
+    "stepsEn": [
+      "Sauté diced onions and sear chicken pieces with turmeric until golden.",
+      "Simmer ground walnuts gently with water in a pot until thickened.",
+      "Add seared chicken, pomegranate molasses, and saffron.",
+      "Simmer gently for 45 minutes until the sauce turns rich, dark, and velvety."
+    ],
+    "chefNote": "ترکیب کمی رب آلوچه با رب انار، مزه اصیل و ملس مازندرانی به این خورشت می‌دهد.",
+    "chefNoteEn": "Blending a touch of sour plum paste with pomegranate molasses gives authentic Mazandarani tang.",
+    "economicTip": "استفاده از ران مرغ به‌جای اردک هم بسیار خوش‌طعم و هم بسیار به‌صرفه‌تر است.",
+    "economicTipEn": "Chicken thighs deliver rich flavor at a fraction of the cost of traditional duck.",
+    "substitutes": [
+      "در صورت نداشتن رب انار، از آب انار غلیظ‌شده استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use reduced pomegranate juice if molasses is unavailable."
+    ],
+    "visualPalette": [
+      "#4a1f1b",
+      "#7c2d12",
+      "#d97706"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 109,
+    "name": "کدو بره مازندرانی",
+    "nameEn": "Kadoo Bareh (Mazandaran Zucchini, Potato & Egg Pan)",
+    "category": "محلی مازندران",
+    "categoryEn": "Mazandaran Regional",
+    "mainIngredients": [
+      "کدو",
+      "سیب‌زمینی",
+      "تخم‌مرغ",
+      "گوجه",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "سیر",
+      "نان"
+    ],
+    "timeMinutes": 40,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "plate",
+      "labelFa": "هر بشقاب (۲۶۰ گرم)",
+      "labelEn": "1 Plate (260g)",
+      "grams": 260
+    },
+    "nutritionPer100g": {
+      "calories": 129,
+      "protein": 6.4,
+      "carbs": 11.2,
+      "fat": 6.5,
+      "fiber": 2.3
+    },
+    "ingredients": [
+      {
+        "name": "کدو سبز حلقه‌ای",
+        "nameEn": "Sliced green zucchini",
+        "amount": "۳ عدد",
+        "amountEn": "3"
+      },
+      {
+        "name": "سیب‌زمینی نگینی",
+        "nameEn": "Diced potatoes",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "تخم‌مرغ",
+        "nameEn": "Eggs",
+        "amount": "۳ عدد",
+        "amountEn": "3"
+      },
+      {
+        "name": "گوجه‌فرنگی خردشده",
+        "nameEn": "Chopped tomatoes",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "پیاز و سیر",
+        "nameEn": "Onion & garlic",
+        "amount": "۱ پیاز و ۲ حبه سیر",
+        "amountEn": "1 onion & 2 cloves"
+      }
+    ],
+    "steps": [
+      "پیاز و سیر را در تابه با روغن و زردچوبه تفت دهید.",
+      "سیب‌زمینی‌های نگینی را اضافه کرده و ۱۰ دقیقه با در بسته نیم‌پز کنید.",
+      "کدوهای حلقه‌شده و گوجه‌فرنگی را بیفزایید و ۸ دقیقه دیگر بپزید تا آب گوجه کشیده شود.",
+      "تخم‌مرغ‌ها را روی مواد بشکنید، در تابه را ببندید و ۵ دقیقه تا بستن سفیده صبر کنید."
+    ],
+    "stepsEn": [
+      "Sauté onion and garlic in oil with turmeric in a wide skillet.",
+      "Add diced potatoes, cover, and cook 10 minutes until half-tender.",
+      "Stir in sliced zucchini and chopped tomatoes; simmer 8 minutes until tender.",
+      "Crack eggs over the vegetables, cover, and cook 5 minutes until eggs set."
+    ],
+    "chefNote": "اگر در پایان کمی نعناع خشک یا جعفری تازه روی کدو بره بپاشید، عطر آن فوق‌العاده می‌شود.",
+    "chefNoteEn": "A pinch of dried mint or fresh parsley at the end elevates the aroma.",
+    "economicTip": "یک شام کامل، رژیمی و فوق‌العاده ارزان با مواد ساده یخچال.",
+    "economicTipEn": "A complete, healthy, ultra-budget dinner from basic fridge staples.",
+    "substitutes": [
+      "می‌توانید کمی پنیر سفید یا فتا در پایان روی آن خرد کنید."
+    ],
+    "substitutesEn": [
+      "Crumble a little feta cheese on top right before serving."
+    ],
+    "visualPalette": [
+      "#3f7d20",
+      "#dc2626",
+      "#f59e0b"
+    ],
+    "dishStyle": "skillet",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 110,
+    "name": "نازخاتون مازندرانی",
+    "nameEn": "Nazkhatoon (Mazandaran Smoky Eggplant & Herb Relish)",
+    "category": "محلی مازندران",
+    "categoryEn": "Mazandaran Regional",
+    "mainIngredients": [
+      "بادمجان",
+      "سبزی",
+      "سیر",
+      "گوجه"
+    ],
+    "optionalIngredients": [
+      "روغن"
+    ],
+    "timeMinutes": 40,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 3,
+    "servingWeightGrams": 150,
+    "customUnit": {
+      "id": "tbsp",
+      "labelFa": "هر قاشق غذاخوری (۲۰ گرم)",
+      "labelEn": "1 Tbsp (20g)",
+      "grams": 20
+    },
+    "nutritionPer100g": {
+      "calories": 57,
+      "protein": 1.8,
+      "carbs": 7.5,
+      "fat": 2.2,
+      "fiber": 2.9
+    },
+    "ingredients": [
+      {
+        "name": "بادمجان کبابی",
+        "nameEn": "Charred eggplants",
+        "amount": "۴ عدد",
+        "amountEn": "4"
+      },
+      {
+        "name": "آبغوره یا آب‌انار ترش",
+        "nameEn": "Verjuice or sour pomegranate juice",
+        "amount": "نصف لیوان",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "سبزی معطر ساطوری (نعناع و ریحان)",
+        "nameEn": "Chopped mint & basil",
+        "amount": "۴ قاشق غذاخوری",
+        "amountEn": "4 tbsp"
+      },
+      {
+        "name": "سیر رنده‌شده",
+        "nameEn": "Grated garlic",
+        "amount": "۳ حبه",
+        "amountEn": "3 cloves"
+      },
+      {
+        "name": "گوجه‌فرنگی رنده‌شده",
+        "nameEn": "Grated tomato",
+        "amount": "۱ عدد",
+        "amountEn": "1"
+      }
+    ],
+    "steps": [
+      "بادمجان‌ها را روی شعله یا فر کبابی کنید، پوست بگیرید و کاملاً ساطوری کنید.",
+      "سیر رنده‌شده، گوجه‌فرنگی و آبغوره را به بادمجان ساطوری اضافه کنید.",
+      "سبزی‌های معطر، گلپر، نمک و فلفل را مخلوط کرده و ۱ ساعت در یخچال بگذارید تا مزه بگیرد."
+    ],
+    "stepsEn": [
+      "Char eggplants over flame or broiler, peel, and finely chop.",
+      "Mix chopped smoky eggplant with grated garlic, grated tomato, and verjuice.",
+      "Fold in fresh herbs, golpar (angelica), salt, and pepper; chill 1 hour before serving."
+    ],
+    "chefNote": "کبابی کردن بادمجان روی شعله مستقیم، طعم دودی اصیل نازخاتون را می‌سازد.",
+    "chefNoteEn": "Charring the eggplants directly over a flame creates the signature smoky flavor.",
+    "economicTip": "بدون نیاز به روغن فراوان، هم چاشنی عالی کنار پلو است و هم پیش‌غذای سبک.",
+    "economicTipEn": "Virtually oil-free—works as both a side relish and a light appetizer.",
+    "substitutes": [
+      "اگر آبغوره ندارید از سرکه سیب یا آبلیمو استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use apple cider vinegar or lime juice if verjuice is unavailable."
+    ],
+    "visualPalette": [
+      "#5b3a29",
+      "#4a7c59",
+      "#9b2226"
+    ],
+    "dishStyle": "dip",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 111,
+    "name": "کوفته تبریزی اصیل",
+    "nameEn": "Koofteh Tabrizi (Authentic Tabriz Stuffed Meatballs)",
+    "category": "محلی آذربایجان",
+    "categoryEn": "Azerbaijan Regional",
+    "mainIngredients": [
+      "گوشت چرخ‌کرده",
+      "برنج",
+      "لپه",
+      "سبزی",
+      "پیاز",
+      "تخم‌مرغ",
+      "رب"
+    ],
+    "optionalIngredients": [
+      "گردو",
+      "زرشک"
+    ],
+    "timeMinutes": 95,
+    "prepMinutes": 35,
+    "cookMinutes": 60,
+    "budgetLevel": "متوسط",
+    "difficulty": "سخت",
+    "baseServings": 4,
+    "servingWeightGrams": 320,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر عدد کوفته (۲۸۰ گرم)",
+      "labelEn": "1 Meatball (280g)",
+      "grams": 280
+    },
+    "nutritionPer100g": {
+      "calories": 174,
+      "protein": 11.8,
+      "carbs": 14.5,
+      "fat": 7.6,
+      "fiber": 2.2
+    },
+    "ingredients": [
+      {
+        "name": "گوشت چرخ‌کرده مخلوط",
+        "nameEn": "Ground beef & lamb",
+        "amount": "۴۰۰ گرم",
+        "amountEn": "400 g"
+      },
+      {
+        "name": "برنج نیم‌پز",
+        "nameEn": "Parboiled rice",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "لپه پخته",
+        "nameEn": "Cooked split peas",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "سبزی کوفته (تره و مرزه)",
+        "nameEn": "Chopped herbs (chives, savory)",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "تخم‌مرغ و رب گوجه",
+        "nameEn": "Egg & tomato paste",
+        "amount": "۱ تخم‌مرغ و ۲ ق غ رب",
+        "amountEn": "1 egg & 2 tbsp paste"
+      }
+    ],
+    "steps": [
+      "برنج و لپه نیم‌پز را با گوشت چرخ‌کرده، پیاز رنده‌شده آب‌گرفته، سبزی و تخم‌مرغ ۱۰ دقیقه کامل ورز دهید.",
+      "از مایه گلوله‌های بزرگ بردارید و وسط آن گردو، پیازداغ و زرشک (یا تخم‌مرغ آب‌پز) بگذارید و محکم گرد کنید.",
+      "سس پیازداغ، رب گوجه، زردچوبه و ۴ لیوان آب را به جوش بیاورید.",
+      "شعله را کم کنید، کوفته‌ها را آرام در سس بگذارید و ۱۵ دقیقه اول در قابلمه را نیمه‌باز بگذارید تا وا نروند."
+    ],
+    "stepsEn": [
+      "Knead parboiled rice, cooked split peas, ground meat, squeezed grated onion, herbs, and egg for 10 minutes.",
+      "Shape large balls stuffed with walnuts, fried onions, and barberries, sealing tightly.",
+      "Simmer tomato paste, sautéed onions, turmeric, and 4 cups water in a wide pot.",
+      "Lower heat, gently place meatballs in sauce, and simmer 45 minutes with lid slightly ajar at first."
+    ],
+    "chefNote": "ورز دادن طولانی و نجوشیدن شدید آب در ۱۵ دقیقه اول، راز اصلی وا نرفتن کوفته تبریزی است.",
+    "chefNoteEn": "Thorough kneading and a gentle simmer (never a rolling boil) keep the meatballs intact.",
+    "economicTip": "ترکیب لپه و برنج باعث می‌شود با مقدار کمی گوشت، غذای سیرکننده برای ۴ نفر آماده شود.",
+    "economicTipEn": "Rice and split peas stretch a modest amount of meat into a hearty 4-person feast.",
+    "substitutes": [
+      "در صورت نداشتن مرزه تازه از مرزه خشک استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use dried savory if fresh herbs are unavailable."
+    ],
+    "visualPalette": [
+      "#9a3412",
+      "#c2410c",
+      "#15803d"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 112,
+    "name": "دلمه برگ مو تبریزی",
+    "nameEn": "Dolmeh Barg-e Mo (Stuffed Grape Leaves)",
+    "category": "محلی آذربایجان",
+    "categoryEn": "Azerbaijan Regional",
+    "mainIngredients": [
+      "برنج",
+      "لپه",
+      "گوشت چرخ‌کرده",
+      "سبزی",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "ماست"
+    ],
+    "timeMinutes": 90,
+    "prepMinutes": 40,
+    "cookMinutes": 50,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 4,
+    "servingWeightGrams": 240,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر ۵ عدد دلمه (۱۵۰ گرم)",
+      "labelEn": "5 Pieces (150g)",
+      "grams": 150
+    },
+    "nutritionPer100g": {
+      "calories": 162,
+      "protein": 7.5,
+      "carbs": 19.0,
+      "fat": 6.2,
+      "fiber": 3.1
+    },
+    "ingredients": [
+      {
+        "name": "برگ مو تازه یا شور",
+        "nameEn": "Grape leaves",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "برنج و لپه نیم‌پز",
+        "nameEn": "Parboiled rice & split peas",
+        "amount": "۱.۵ پیمانه",
+        "amountEn": "1.5 cups"
+      },
+      {
+        "name": "گوشت چرخ‌کرده",
+        "nameEn": "Ground beef",
+        "amount": "۲۰۰ گرم",
+        "amountEn": "200 g"
+      },
+      {
+        "name": "سبزی دلمه ساطوری",
+        "nameEn": "Chopped dolma herbs",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "پیازداغ و ادویه",
+        "nameEn": "Fried onion & spices",
+        "amount": "۱ پیاز بزرگ",
+        "amountEn": "1 large onion"
+      }
+    ],
+    "steps": [
+      "گوشت را با پیازداغ و زردچوبه تفت دهید، سپس برنج نیم‌پز، لپه پخته و سبزی دلمه را مخلوط کنید.",
+      "روی هر برگ مو یک قاشق از مواد بگذارید و بقچه‌ای یا لوله‌ای محکم بپیچید.",
+      "دلمه‌ها را فشرده در قابلمه بچینید و یک بشقاب سنگین روی آن‌ها بگذارید تا باز نشوند.",
+      "۱.۵ لیوان آب، کمی روغن و چاشنی سرکه‌شیره اضافه کنید و ۴۵ دقیقه با حرارت ملایم بپزید."
+    ],
+    "stepsEn": [
+      "Sauté ground meat with onions and turmeric; mix with parboiled rice, cooked split peas, and herbs.",
+      "Place a spoonful of filling on each grape leaf and roll tightly.",
+      "Pack rolls snugly into a pot and weigh them down with an inverted heatproof plate.",
+      "Pour in water, oil, and sweet-sour vinegar glaze; simmer gently 45 minutes."
+    ],
+    "chefNote": "چاشنی سرکه و شیره انگور (یا شکر و آبلیمو) در ۱۵ دقیقه آخر، طعم مجلسی تبریزی به دلمه می‌دهد.",
+    "chefNoteEn": "Adding a sweet-and-sour vinegar-syrup glaze in the last 15 minutes gives classic Tabrizi flavor.",
+    "economicTip": "نسخه بدون گوشت (با لپه و برنج بیشتر) هم بسیار محبوب و کاملاً اقتصادی است.",
+    "economicTipEn": "Omit meat and add extra split peas for a delicious vegetarian budget version.",
+    "substitutes": [
+      "اگر برگ مو ندارید، همین مواد برای دلمه کلم یا فلفل دلمه‌ای عالی است."
+    ],
+    "substitutesEn": [
+      "Use the same filling for stuffed cabbage or bell peppers."
+    ],
+    "visualPalette": [
+      "#365314",
+      "#4d7c0f",
+      "#d97706"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 113,
+    "name": "آش دوغ اردبیلی",
+    "nameEn": "Ash-e Doogh (Ardabil Yogurt, Herb & Chickpea Soup)",
+    "category": "محلی اردبیل",
+    "categoryEn": "Ardabil Regional",
+    "mainIngredients": [
+      "ماست",
+      "برنج",
+      "نخود",
+      "سبزی",
+      "سیر"
+    ],
+    "optionalIngredients": [
+      "تخم‌مرغ",
+      "کره"
+    ],
+    "timeMinutes": 65,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "budgetLevel": "اقتصادی",
+    "difficulty": "متوسط",
+    "baseServings": 4,
+    "servingWeightGrams": 300,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۳۰۰ گرم)",
+      "labelEn": "1 Bowl (300g)",
+      "grams": 300
+    },
+    "nutritionPer100g": {
+      "calories": 98,
+      "protein": 4.6,
+      "carbs": 13.5,
+      "fat": 2.8,
+      "fiber": 2.4
+    },
+    "ingredients": [
+      {
+        "name": "ماست چکیده یا دوغ غلیظ",
+        "nameEn": "Thick yogurt / buttermilk",
+        "amount": "۵۰۰ گرم",
+        "amountEn": "500 g"
+      },
+      {
+        "name": "برنج نیم‌دانه",
+        "nameEn": "Short-grain rice",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "نخود پخته",
+        "nameEn": "Cooked chickpeas",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "سبزی آش (گشنیز، تره، شوید)",
+        "nameEn": "Chopped herbs (cilantro, dill, chives)",
+        "amount": "۳۰۰ گرم",
+        "amountEn": "300 g"
+      },
+      {
+        "name": "سیر خردشده",
+        "nameEn": "Minced garlic",
+        "amount": "۳ حبه",
+        "amountEn": "3 cloves"
+      }
+    ],
+    "steps": [
+      "ماست را با آب (و در صورت تمایل ۱ تخم‌مرغ برای نبریدن) خوب هم بزنید تا یکدست شود.",
+      "برنج شسته‌شده را اضافه کرده و روی شعله ملایم مدام هم بزنید تا به جوش بیاید و ماست نبرد.",
+      "نخود پخته و سبزی خردشده را بیفزایید و ۲۵ دقیقه بپزید تا آش جا بیفتد.",
+      "سیر تفت‌داده‌شده و نعناع‌داغ را روی کاسه‌های آش بریزید و داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Whisk yogurt with water (and optionally 1 egg to prevent curdling) until completely smooth.",
+      "Add rinsed rice and stir continuously over medium-low heat until it comes to a gentle boil.",
+      "Stir in cooked chickpeas and chopped herbs; simmer 25 minutes until creamy.",
+      "Top with sautéed garlic and mint oil and serve piping hot."
+    ],
+    "chefNote": "در آش دوغ اردبیلی تا زمان جوش آمدن نباید هم زدن را متوقف کنید و نمک را حتماً در پایان بزنید.",
+    "chefNoteEn": "Stir continuously until boiling and add salt only at the very end so the yogurt never curdles.",
+    "economicTip": "بسیار اقتصادی، سبک و سرشار از پروبیوتیک و فیبر گیاهی.",
+    "economicTipEn": "Very affordable, probiotic-rich, and packed with plant fiber.",
+    "substitutes": [
+      "می‌توانید کمی کوفته‌ریزه گوشت هم برای مجلسی‌تر شدن به آن اضافه کنید."
+    ],
+    "substitutesEn": [
+      "Add tiny spiced meatballs for a heartier festive version."
+    ],
+    "visualPalette": [
+      "#f5f5f4",
+      "#4d7c0f",
+      "#eab308"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": false,
+    "isKidFriendly": true
+  },
+  {
+    "id": 118,
+    "name": "قیقناخ آذربایجانی",
+    "nameEn": "Gheyghanakh (Azerbaijani Saffron Honey Egg Crepe)",
+    "category": "محلی آذربایجان",
+    "categoryEn": "Azerbaijan Regional",
+    "mainIngredients": [
+      "تخم‌مرغ",
+      "آرد",
+      "ماست",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "گردو",
+      "کره"
+    ],
+    "timeMinutes": 25,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 180,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر برش (۹۰ گرم)",
+      "labelEn": "1 Slice (90g)",
+      "grams": 90
+    },
+    "nutritionPer100g": {
+      "calories": 232,
+      "protein": 8.5,
+      "carbs": 22.0,
+      "fat": 12.2,
+      "fiber": 0.9
+    },
+    "ingredients": [
+      {
+        "name": "تخم‌مرغ",
+        "nameEn": "Eggs",
+        "amount": "۳ عدد",
+        "amountEn": "3"
+      },
+      {
+        "name": "آرد سفید",
+        "nameEn": "All-purpose flour",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "ماست",
+        "nameEn": "Yogurt",
+        "amount": "۲ قاشق غذاخوری",
+        "amountEn": "2 tbsp"
+      },
+      {
+        "name": "عسل یا شیره و گردو",
+        "nameEn": "Honey/syrup & walnuts",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "زعفران و هل",
+        "nameEn": "Saffron & cardamom",
+        "amount": "کمی",
+        "amountEn": "A pinch"
+      }
+    ],
+    "steps": [
+      "تخم‌مرغ‌ها را با ماست، زعفران و هل خوب هم بزنید تا کف کند.",
+      "آرد را کم‌کم اضافه کنید تا مایه‌ای روان و بدون گلوله به دست آید.",
+      "کره یا روغن را در تابه داغ کنید، مایه را بریزید و با حرارت ملایم هر دو طرف را طلایی کنید.",
+      "روی آن عسل یا شربت گرم و گردوی خردشده بریزید و داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Whisk eggs with yogurt, saffron, and cardamom until frothy.",
+      "Gradually whisk in flour until a smooth, lump-free batter forms.",
+      "Pour into a buttered skillet over low heat and cook until golden on both sides.",
+      "Drizzle with warm honey or syrup and top with crushed walnuts."
+    ],
+    "chefNote": "افزودن یک قاشق ماست باعث پف عالی و بافت نرم و لطیف قیقناخ می‌شود.",
+    "chefNoteEn": "A spoonful of yogurt gives Gheyghanakh its signature tender, airy puff.",
+    "economicTip": "صبحانه یا عصرانه بسیار مقوی و فوری با کمترین هزینه.",
+    "economicTipEn": "A rich, comforting breakfast or snack ready in 15 minutes on a tight budget.",
+    "substitutes": [
+      "به‌جای عسل می‌توانید از شیره انگور یا خرما استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Swap honey for grape molasses or date syrup."
+    ],
+    "visualPalette": [
+      "#d97706",
+      "#f59e0b",
+      "#78350f"
+    ],
+    "dishStyle": "kuku",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 114,
+    "name": "بریانی اصفهان",
+    "nameEn": "Beryani Isfahani (Spiced Roasted Lamb on Sangak)",
+    "category": "محلی اصفهان",
+    "categoryEn": "Isfahan Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "پیاز",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "کره",
+      "گردو"
+    ],
+    "timeMinutes": 110,
+    "prepMinutes": 20,
+    "cookMinutes": 90,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 240,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر پرس بریانی (۲۴۰ گرم)",
+      "labelEn": "1 Serving (240g)",
+      "grams": 240
+    },
+    "nutritionPer100g": {
+      "calories": 267,
+      "protein": 17.5,
+      "carbs": 16.0,
+      "fat": 14.8,
+      "fiber": 1.2
+    },
+    "ingredients": [
+      {
+        "name": "گوشت سردست گوسفندی",
+        "nameEn": "Lamb shoulder meat",
+        "amount": "۵۰۰ گرم",
+        "amountEn": "500 g"
+      },
+      {
+        "name": "پیاز",
+        "nameEn": "Onion",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "نان سنگک تازه",
+        "nameEn": "Fresh Sangak flatbread",
+        "amount": "۲ تکه",
+        "amountEn": "2 pieces"
+      },
+      {
+        "name": "دارچین، نعناع خشک و زعفران",
+        "nameEn": "Cinnamon, dried mint & saffron",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "گوشت را با پیاز، چوب دارچین و آب بپزید تا کاملاً نرم شود (حدود ۷۵ دقیقه).",
+      "گوشت پخته را از آب خارج کرده و همراه با کمی نعناع خشک و دارچین چرخ یا ساطوری کنید.",
+      "در کفگیر بریانی یا تابه کوچک، کمی چربی آب‌گوشت، زعفران و دارچین بریزید و گوشت چرخ‌شده را چند دقیقه تفت دهید.",
+      "نان سنگک را در آب گوشت چرب بزنید و بریانی داغ را روی آن برگردانید و با ریحان و پیاز سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer lamb shoulder with onion and cinnamon stick until fall-apart tender (~75 min).",
+      "Remove cooked meat and mince finely with dried mint and ground cinnamon.",
+      "Sear the minced meat in a small pan with a spoonful of broth fat and saffron until sizzling.",
+      "Dip flatbread in the savory broth, invert the hot spiced meat on top, and serve with fresh basil."
+    ],
+    "chefNote": "راز طعم اصیل بریانی اصفهان، ترکیب دارچین فراوان، نعناع خشک و تفت دادن نهایی در کفگیر داغ است.",
+    "chefNoteEn": "Generous cinnamon, dried mint, and the final sizzle in a small pan define Isfahan Beryani.",
+    "economicTip": "آب‌گوشت باقی‌مانده را می‌توانید با کشک یا نان تیلیت به عنوان پیش‌غذا میل کنید.",
+    "economicTipEn": "Serve the rich leftover lamb broth as a comforting starter with bread.",
+    "substitutes": [
+      "در خانه می‌توان از گوشت گوساله کمی چرب هم استفاده کرد."
+    ],
+    "substitutesEn": [
+      "Use slightly marbled beef chuck if lamb shoulder is unavailable."
+    ],
+    "visualPalette": [
+      "#78350f",
+      "#b45309",
+      "#15803d"
+    ],
+    "dishStyle": "kebab",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 115,
+    "name": "خورش ماست اصفهان",
+    "nameEn": "Khoresh Mast (Isfahan Saffron Yogurt & Lamb Dessert-Side)",
+    "category": "محلی اصفهان",
+    "categoryEn": "Isfahan Regional",
+    "mainIngredients": [
+      "ماست",
+      "گوشت خورشتی",
+      "پیاز"
+    ],
+    "optionalIngredients": [
+      "گردو",
+      "زرشک"
+    ],
+    "timeMinutes": 115,
+    "prepMinutes": 25,
+    "cookMinutes": 90,
+    "budgetLevel": "آزاد",
+    "difficulty": "سخت",
+    "baseServings": 4,
+    "servingWeightGrams": 180,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه کوچک (۱۸۰ گرم)",
+      "labelEn": "1 Small Bowl (180g)",
+      "grams": 180
+    },
+    "nutritionPer100g": {
+      "calories": 182,
+      "protein": 10.2,
+      "carbs": 16.5,
+      "fat": 8.4,
+      "fiber": 0.5
+    },
+    "ingredients": [
+      {
+        "name": "ماست چکیده پرچرب",
+        "nameEn": "Thick strained yogurt",
+        "amount": "۵۰۰ گرم",
+        "amountEn": "500 g"
+      },
+      {
+        "name": "گوشت گردن پخته و کوبیده",
+        "nameEn": "Cooked shredded lamb neck",
+        "amount": "۲۵۰ گرم",
+        "amountEn": "250 g"
+      },
+      {
+        "name": "شکر و زعفران غلیظ",
+        "nameEn": "Sugar & brewed saffron",
+        "amount": "۴ قاشق غذاخوری",
+        "amountEn": "4 tbsp"
+      },
+      {
+        "name": "گلاب، گردو و زرشک",
+        "nameEn": "Rosewater, walnuts & barberries",
+        "amount": "برای تزیین",
+        "amountEn": "For garnish"
+      }
+    ],
+    "steps": [
+      "گوشت گردن را با پیاز بپزید تا کاملاً له شود، سپس با گوشت‌کوب آنقدر بکوبید تا کاملاً کش‌دار شود.",
+      "ماست چکیده و شکر را روی حرارت ملایم هم بزنید و گوشت کوبیده‌شده را اضافه کنید.",
+      "زعفران دم‌کرده غلیظ و گلاب را اضافه کرده و هم بزنید تا مایه‌ای کاملاً کش‌دار و طلایی شود.",
+      "چند ساعت در یخچال خنک کنید و با زرشک و خلال بادام و گردو تزیین و سرد سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer lamb neck with onion until super tender, then pound until smooth and stretchy.",
+      "Gently warm strained yogurt with sugar over low heat and fold in the pounded meat.",
+      "Stir in rich brewed saffron and rosewater until silky, golden, and elastic.",
+      "Chill thoroughly for several hours and garnish with barberries and walnuts."
+    ],
+    "chefNote": "خورش ماست برخلاف اسمش سرد سرو می‌شود و هرچه گوشت بیشتر کوبیده شود کش‌دارتر می‌شود.",
+    "chefNoteEn": "Unlike other khoresh, Khoresh Mast is served chilled; thorough pounding creates its famed elasticity.",
+    "economicTip": "با مقدار کمی گوشت گردن می‌توان یک دیس کامل پیش‌غذای مجلسی برای مهمانی تهیه کرد.",
+    "economicTipEn": "A small amount of lamb neck yields a generous festive platter for guests.",
+    "substitutes": [
+      "برای نسخه سریع‌تر می‌توان از گوشت مرغ پخته و کوبیده استفاده کرد."
+    ],
+    "substitutesEn": [
+      "Cooked pounded chicken works for a quicker, lighter home version."
+    ],
+    "visualPalette": [
+      "#f59e0b",
+      "#fbbf24",
+      "#b91c1c"
+    ],
+    "dishStyle": "dip",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 116,
+    "name": "حلیم بادمجان اصفهان",
+    "nameEn": "Halim Bademjan (Isfahan Creamy Eggplant, Lentil & Lamb Dip)",
+    "category": "محلی اصفهان",
+    "categoryEn": "Isfahan Regional",
+    "mainIngredients": [
+      "بادمجان",
+      "گوشت خورشتی",
+      "عدس",
+      "کشک",
+      "پیاز",
+      "سیر",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "گردو",
+      "نان"
+    ],
+    "timeMinutes": 95,
+    "prepMinutes": 25,
+    "cookMinutes": 70,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 4,
+    "servingWeightGrams": 240,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۲۴۰ گرم)",
+      "labelEn": "1 Bowl (240g)",
+      "grams": 240
+    },
+    "nutritionPer100g": {
+      "calories": 162,
+      "protein": 9.4,
+      "carbs": 11.2,
+      "fat": 8.8,
+      "fiber": 3.6
+    },
+    "ingredients": [
+      {
+        "name": "بادمجان",
+        "nameEn": "Eggplants",
+        "amount": "۴ عدد",
+        "amountEn": "4"
+      },
+      {
+        "name": "گوشت خورشتی پخته",
+        "nameEn": "Cooked lamb/beef",
+        "amount": "۲۰۰ گرم",
+        "amountEn": "200 g"
+      },
+      {
+        "name": "عدس یا برنج پخته",
+        "nameEn": "Cooked lentils or rice",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "کشک، پیازداغ و سیرداغ",
+        "nameEn": "Kashk, fried onion & garlic",
+        "amount": "نصف پیمانه کشک",
+        "amountEn": "1/2 cup kashk"
+      },
+      {
+        "name": "نعناع‌داغ و گردو",
+        "nameEn": "Mint oil & walnuts",
+        "amount": "برای تزیین",
+        "amountEn": "For garnish"
+      }
+    ],
+    "steps": [
+      "گوشت را با پیاز بپزید و ریش‌ریش کنید؛ عدس را نیز جداگانه بپزید تا نرم شود.",
+      "بادمجان‌ها را سرخ یا کبابی کنید و همراه با گوشت و عدس کاملاً بکوبید تا کش‌دار شود.",
+      "کشک و کمی آب گوشت اضافه کنید و روی شعله ملایم ۱۵ دقیقه هم بزنید تا کاملاً یکدست شود.",
+      "با نعناع‌داغ، سیرداغ، پیازداغ و گردو تزیین و با نان سنگک داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer meat with onion until tender and shred; cook lentils separately until soft.",
+      "Fry or roast eggplants, then mash together with shredded meat and lentils until stretchy.",
+      "Stir in kashk (whey) and a splash of broth; simmer gently 15 minutes while stirring.",
+      "Garnish with mint oil, fried garlic, crispy onions, and walnuts; serve with warm flatbread."
+    ],
+    "chefNote": "کوبیدن بادمجان و گوشت در حالت داغ، بافت کش‌دار و اصیل حلیم بادمجان اصفهانی را ایجاد می‌کند.",
+    "chefNoteEn": "Pounding the eggplant and shredded meat while hot creates the iconic stretchy texture.",
+    "economicTip": "در نسخه گیاهی می‌توانید گوشت را حذف و عدس را بیشتر کنید.",
+    "economicTipEn": "Omit meat and increase lentils for an economical vegetarian version.",
+    "substitutes": [
+      "به‌جای عدس می‌توان از لوبیا سفید پخته هم استفاده کرد."
+    ],
+    "substitutesEn": [
+      "White beans can replace lentils for an even creamier texture."
+    ],
+    "visualPalette": [
+      "#78716c",
+      "#d6d3d1",
+      "#15803d"
+    ],
+    "dishStyle": "dip",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 117,
+    "name": "کله‌جوش سنتی (اشکنه کشک)",
+    "nameEn": "Kaleh Joosh (Traditional Persian Kashk & Walnut Broth)",
+    "category": "محلی اصفهان",
+    "categoryEn": "Isfahan Regional",
+    "mainIngredients": [
+      "کشک",
+      "پیاز",
+      "گردو",
+      "روغن",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "سیر"
+    ],
+    "timeMinutes": 30,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۲۶۰ گرم)",
+      "labelEn": "1 Bowl (260g)",
+      "grams": 260
+    },
+    "nutritionPer100g": {
+      "calories": 146,
+      "protein": 7.8,
+      "carbs": 7.2,
+      "fat": 9.5,
+      "fiber": 1.1
+    },
+    "ingredients": [
+      {
+        "name": "کشک غلیظ",
+        "nameEn": "Thick kashk (fermented whey)",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "پیاز نگینی",
+        "nameEn": "Diced onion",
+        "amount": "۱ عدد بزرگ",
+        "amountEn": "1 large"
+      },
+      {
+        "name": "مغز گردوی خردشده",
+        "nameEn": "Chopped walnuts",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "نعناع خشک و زردچوبه",
+        "nameEn": "Dried mint & turmeric",
+        "amount": "۱ قاشق غذاخوری",
+        "amountEn": "1 tbsp"
+      },
+      {
+        "name": "نان خشک یا سنگک برای تیلیت",
+        "nameEn": "Bread for dipping",
+        "amount": "به میزان لازم",
+        "amountEn": "To serve"
+      }
+    ],
+    "steps": [
+      "پیاز نگینی را در روغن طلایی کنید و زردچوبه و نعناع خشک را به مدت ۱۰ ثانیه تفت دهید.",
+      "گردوی خردشده را اضافه کرده و کمی تفت دهید تا عطر آن آزاد شود.",
+      "کشک را با ۲ لیوان آب ولرم رقیق کرده و به قابلمه اضافه کنید.",
+      "۱۰ دقیقه روی حرارت ملایم بگذارید تا فقط یک قل بزند (نجوشد تا نبرد) و با نان تیلیت سرو کنید."
+    ],
+    "stepsEn": [
+      "Sauté diced onion until golden; stir in turmeric and dried mint for 10 seconds.",
+      "Add chopped walnuts and toast briefly until fragrant.",
+      "Dilute kashk with 2 cups warm water and pour into the pot.",
+      "Simmer gently for 10 minutes without hard boiling; serve hot with torn flatbread."
+    ],
+    "chefNote": "نعناع خشک را بیشتر از ۱۰ ثانیه تفت ندهید تا تلخ نشود و رنگ سبز زیبایش بماند.",
+    "chefNoteEn": "Fry dried mint for no more than 10 seconds so it stays vibrant green and never turns bitter.",
+    "economicTip": "غذایی ۲۰ دقیقه‌ای، فوق‌العاده مقوی، سرشار از کلسیم و بسیار کم‌هزینه.",
+    "economicTipEn": "Ready in 20 minutes, rich in calcium, and ultra budget-friendly.",
+    "substitutes": [
+      "در صورت نداشتن گردو، با همان پیازداغ و نعناع‌داغ نیز عالی است."
+    ],
+    "substitutesEn": [
+      "Still delicious without walnuts if you're keeping it extra simple."
+    ],
+    "visualPalette": [
+      "#e7e5e4",
+      "#3f6212",
+      "#a16207"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 119,
+    "name": "قنبرپلو شیرازی",
+    "nameEn": "Ghanbar Polo (Shirazi Meatball, Walnut & Raisin Rice)",
+    "category": "محلی شیراز",
+    "categoryEn": "Shiraz Regional",
+    "mainIngredients": [
+      "برنج",
+      "گوشت چرخ‌کرده",
+      "گردو",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "زرشک"
+    ],
+    "timeMinutes": 75,
+    "prepMinutes": 25,
+    "cookMinutes": 50,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 330,
+    "customUnit": {
+      "id": "scoop",
+      "labelFa": "هر کفگیر پلو (۱۲۰ گرم)",
+      "labelEn": "1 Scoop (120g)",
+      "grams": 120
+    },
+    "nutritionPer100g": {
+      "calories": 198,
+      "protein": 7.4,
+      "carbs": 24.5,
+      "fat": 7.8,
+      "fiber": 1.8
+    },
+    "ingredients": [
+      {
+        "name": "برنج",
+        "nameEn": "Basmati rice",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "گوشت چرخ‌کرده",
+        "nameEn": "Ground beef/lamb",
+        "amount": "۲۵۰ گرم",
+        "amountEn": "250 g"
+      },
+      {
+        "name": "مغز گردوی خردشده",
+        "nameEn": "Chopped walnuts",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "کشمش پلویی و شیره انگور",
+        "nameEn": "Raisins & grape molasses",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "پیاز و آرد نخودچی",
+        "nameEn": "Onion & chickpea flour",
+        "amount": "۱ پیاز و ۱ ق غ آرد",
+        "amountEn": "1 onion & 1 tbsp flour"
+      }
+    ],
+    "steps": [
+      "گوشت چرخ‌کرده را با پیاز رنده‌شده و ادویه ورز دهید و کوفته‌ریزه‌های کوچک درست کرده و سرخ کنید.",
+      "پیازداغ فراوان، گردو و کشمش را تفت دهید و با کوفته‌ریزه‌ها و ۲ قاشق شیره انگور مخلوط کنید.",
+      "برنج را آبکش کنید و لایه‌لایه با مایه قنبرپلو در قابلمه بریزید.",
+      "۳۵ دقیقه دم بیندازید تا عطر دارچین، گردو و شیره به خورد برنج برود."
+    ],
+    "stepsEn": [
+      "Knead ground meat with grated onion and spices; roll into tiny meatballs and fry.",
+      "Sauté onions, walnuts, and raisins; toss with the meatballs and 2 tbsp grape molasses.",
+      "Parboil and drain rice, then layer alternately with the sweet-savory meatball mix.",
+      "Steam for 35 minutes until aromatic and fluffy."
+    ],
+    "chefNote": "کمی رب انار ملس در کنار شیره انگور، تعادل مزه شیرین و ترش اصیل شیرازی را ایجاد می‌کند.",
+    "chefNoteEn": "Pairing a spoonful of pomegranate molasses with grape syrup balances the sweet-tart Shirazi flavor.",
+    "economicTip": "کوفته‌ریزه‌ها با گردو و کشمش باعث می‌شوند با ۲۵۰ گرم گوشت یک پلوی مجلسی برای ۳ نفر بسازید.",
+    "economicTipEn": "Walnuts and raisins stretch 250g of ground meat into a festive 3-serving pilaf.",
+    "substitutes": [
+      "به‌جای شیره انگور می‌توانید از ترکیب کمی شکر و آبلیمو استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Substitute a touch of sugar and lime juice if grape molasses is unavailable."
+    ],
+    "visualPalette": [
+      "#7c2d12",
+      "#f59e0b",
+      "#fef3c7"
+    ],
+    "dishStyle": "rice",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": true
+  },
+  {
+    "id": 120,
+    "name": "دوپیازه آلو شیرازی",
+    "nameEn": "Dopiaze Aloo Shirazi (Caramelized Onion & Potato Skillet)",
+    "category": "محلی شیراز",
+    "categoryEn": "Shiraz Regional",
+    "mainIngredients": [
+      "سیب‌زمینی",
+      "پیاز",
+      "روغن",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "رب",
+      "گوجه",
+      "سبزی"
+    ],
+    "timeMinutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "plate",
+      "labelFa": "هر بشقاب (۲۶۰ گرم)",
+      "labelEn": "1 Plate (260g)",
+      "grams": 260
+    },
+    "nutritionPer100g": {
+      "calories": 162,
+      "protein": 3.2,
+      "carbs": 22.0,
+      "fat": 6.8,
+      "fiber": 2.8
+    },
+    "ingredients": [
+      {
+        "name": "سیب‌زمینی (آلو در گویش شیرازی)",
+        "nameEn": "Potatoes",
+        "amount": "۳ عدد متوسط",
+        "amountEn": "3 medium"
+      },
+      {
+        "name": "پیاز خلالی فراوان",
+        "nameEn": "Thinly sliced onions",
+        "amount": "۲ عدد بزرگ",
+        "amountEn": "2 large"
+      },
+      {
+        "name": "رب گوجه‌فرنگی (اختیاری)",
+        "nameEn": "Tomato paste (optional)",
+        "amount": "۱ قاشق غذاخوری",
+        "amountEn": "1 tbsp"
+      },
+      {
+        "name": "زردچوبه، نمک، فلفل و آبلیمو",
+        "nameEn": "Turmeric, salt, pepper & lime",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "سیب‌زمینی‌ها را آب‌پز کرده، پوست بگیرید و به مکعب‌های درشت خرد کنید.",
+      "پیازهای خلالی فراوان را در روغن سرخ کنید تا کاملاً طلایی و کاراملی شوند.",
+      "زردچوبه (و در صورت تمایل ۱ قاشق رب گوجه) را با پیاز تفت دهید.",
+      "سیب‌زمینی‌ها را اضافه کنید و ۵ دقیقه با پیازداغ تفت دهید؛ با نان و سبزی خوردن سرو کنید."
+    ],
+    "stepsEn": [
+      "Boil potatoes until tender, peel, and cut into hearty cubes.",
+      "Fry plenty of thinly sliced onions in oil until deeply golden and caramelized.",
+      "Bloom turmeric (and optional tomato paste) in the onions.",
+      "Toss in the potatoes for 5 minutes until coated and golden; serve with flatbread and fresh herbs."
+    ],
+    "chefNote": "در گویش شیرازی به سیب‌زمینی «آلو» می‌گویند؛ راز خوشمزگی آن پیازداغ فراوان و طلایی است.",
+    "chefNoteEn": "In Shirazi dialect 'aloo' means potato; generous caramelized onions are the secret to its flavor.",
+    "economicTip": "یکی از ارزان‌ترین، سریع‌ترین و محبوب‌ترین شام‌های گیاهی ایران.",
+    "economicTipEn": "One of Iran's cheapest, fastest, and most beloved vegetarian dinners.",
+    "substitutes": [
+      "می‌توانید در پایان کمی جعفری خردشده و آب‌نارنج روی آن بریزید."
+    ],
+    "substitutesEn": [
+      "Finish with chopped parsley and fresh sour orange or lime juice."
+    ],
+    "visualPalette": [
+      "#ca8a04",
+      "#a16207",
+      "#15803d"
+    ],
+    "dishStyle": "skillet",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 121,
+    "name": "اشکنه قروت (کشک) خراسانی",
+    "nameEn": "Eshkeneh Ghoroot (Khorasan Kashk & Walnut Broth)",
+    "category": "محلی خراسان",
+    "categoryEn": "Khorasan Regional",
+    "mainIngredients": [
+      "کشک",
+      "پیاز",
+      "گردو",
+      "روغن",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "سیر",
+      "تخم‌مرغ"
+    ],
+    "timeMinutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 270,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۲۷۰ گرم)",
+      "labelEn": "1 Bowl (270g)",
+      "grams": 270
+    },
+    "nutritionPer100g": {
+      "calories": 153,
+      "protein": 8.2,
+      "carbs": 8.0,
+      "fat": 9.8,
+      "fiber": 1.3
+    },
+    "ingredients": [
+      {
+        "name": "قروت یا کشک غلیظ",
+        "nameEn": "Ghoroot or thick kashk",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "پیاز نگینی",
+        "nameEn": "Diced onion",
+        "amount": "۱ عدد بزرگ",
+        "amountEn": "1 large"
+      },
+      {
+        "name": "مغز گردوی خردشده",
+        "nameEn": "Chopped walnuts",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "نعناع خشک و زردچوبه",
+        "nameEn": "Dried mint & turmeric",
+        "amount": "۱ قاشق غذاخوری",
+        "amountEn": "1 tbsp"
+      },
+      {
+        "name": "نان محلی برای تیلیت",
+        "nameEn": "Flatbread for dipping",
+        "amount": "به میزان لازم",
+        "amountEn": "To serve"
+      }
+    ],
+    "steps": [
+      "پیاز را در روغن تفت دهید تا طلایی شود، سپس زردچوبه و نعناع خشک را سریع تفت دهید.",
+      "گردوی خردشده را اضافه کنید و ۲ لیوان آب جوش بریزید.",
+      "کشک سابیده‌شده را کم‌کم اضافه کرده و روی شعله ملایم هم بزنید تا یکدست و گرم شود.",
+      "با نان تیلیت، پیازداغ و گردو سرو کنید."
+    ],
+    "stepsEn": [
+      "Sauté diced onion until golden, then quickly bloom turmeric and dried mint.",
+      "Add chopped walnuts and pour in 2 cups hot water.",
+      "Slowly stir in smooth kashk over low heat until heated through without hard boiling.",
+      "Serve steaming hot over torn flatbread topped with crispy onions and walnuts."
+    ],
+    "chefNote": "اگر قروت اصل خراسانی (کشک سیاه و سفید) دارید، آن را با دست در آب ولرم بسابید تا طعمی بی‌نظیر بگیرد.",
+    "chefNoteEn": "Whisking kashk smoothly in warm water before adding keeps the broth velvety.",
+    "economicTip": "غذایی سنتی، بسیار مقوی و کم‌هزینه برای شب‌های سرد.",
+    "economicTipEn": "A warming, protein-rich traditional winter meal at minimal cost.",
+    "substitutes": [
+      "می‌توانید یک عدد سیب‌زمینی نگینی پخته هم به آن اضافه کنید."
+    ],
+    "substitutesEn": [
+      "Add diced boiled potato for an even heartier bowl."
+    ],
+    "visualPalette": [
+      "#e7e5e4",
+      "#3f6212",
+      "#78350f"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 122,
+    "name": "شله مشهدی اصیل",
+    "nameEn": "Sholeh Mashhadi (Khorasan Slow-Cooked Meat & Legume Stew)",
+    "category": "محلی خراسان",
+    "categoryEn": "Khorasan Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "لوبیا",
+      "نخود",
+      "عدس",
+      "برنج",
+      "پیاز"
+    ],
+    "optionalIngredients": [
+      "روغن",
+      "ماش"
+    ],
+    "timeMinutes": 180,
+    "prepMinutes": 30,
+    "cookMinutes": 150,
+    "budgetLevel": "متوسط",
+    "difficulty": "سخت",
+    "baseServings": 6,
+    "servingWeightGrams": 320,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۳۲۰ گرم)",
+      "labelEn": "1 Bowl (320g)",
+      "grams": 320
+    },
+    "nutritionPer100g": {
+      "calories": 146,
+      "protein": 9.2,
+      "carbs": 16.5,
+      "fat": 4.8,
+      "fiber": 4.2
+    },
+    "ingredients": [
+      {
+        "name": "گوشت خورشتی",
+        "nameEn": "Beef/lamb stew meat",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "حبوبات مخلوط (لوبیا، نخود، ماش، عدس)",
+        "nameEn": "Mixed legumes",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "بلغور گندم و برنج",
+        "nameEn": "Cracked wheat & rice",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "پیاز و ادویه شله (دارچین، زنجبیل، جوز هندی)",
+        "nameEn": "Onion & warm spices",
+        "amount": "۲ پیاز و ادویه",
+        "amountEn": "2 onions & spices"
+      }
+    ],
+    "steps": [
+      "حبوبات خیس‌خورده را جداگانه بپزید؛ گوشت را نیز با پیاز بپزید و کاملاً ریش‌ریش کنید.",
+      "برنج و بلغور را با آب گوشت بپزید تا کاملاً باز شوند و لعاب بیندازند.",
+      "حبوبات پخته، گوشت ریش‌ریش و ادویه‌های گرم (دارچین، فلفل، زنجبیل) را اضافه کنید.",
+      "مدام هم بزنید و بکوبید تا شله کاملاً کش‌دار و جاافتاده شود؛ با قیمه روی آن سرو کنید."
+    ],
+    "stepsEn": [
+      "Cook soaked legumes until soft; simmer meat with onions and shred finely.",
+      "Simmer rice and cracked wheat in the meat broth until creamy.",
+      "Combine cooked legumes, shredded meat, and warm spices (cinnamon, pepper, ginger).",
+      "Stir and mash continuously over low heat until thick and stretchy."
+    ],
+    "chefNote": "راز طعم شله مشهدی ادویه‌های گرم (دارچین، جوز هندی، فلفل سیاه) و هم زدن مداوم در ساعت آخر است.",
+    "chefNoteEn": "Warm aromatic spices (cinnamon, nutmeg, black pepper) and patient stirring define Sholeh Mashhadi.",
+    "economicTip": "با ۳۵۰ گرم گوشت و حبوبات متنوع، یک دیگ کامل برای ۶ نفر آماده می‌شود.",
+    "economicTipEn": "Mixed legumes turn 350g of meat into a massive 6-person feast.",
+    "substitutes": [
+      "اگر قیمه آماده ندارید، روی آن را با پیازداغ و دارچین تزیین کنید."
+    ],
+    "substitutesEn": [
+      "Top with crispy caramelized onions and cinnamon if serving without gheimeh."
+    ],
+    "visualPalette": [
+      "#78350f",
+      "#a16207",
+      "#dc2626"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 123,
+    "name": "قلیه ماهی جنوبی",
+    "nameEn": "Ghalieh Mahi (Southern Persian Spicy Tamarind & Herb Fish Stew)",
+    "category": "محلی جنوب",
+    "categoryEn": "Southern Regional",
+    "mainIngredients": [
+      "ماهی",
+      "سبزی",
+      "سیر",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج"
+    ],
+    "timeMinutes": 70,
+    "prepMinutes": 25,
+    "cookMinutes": 45,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 270,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۵ گرم)",
+      "labelEn": "1 Ladle (95g)",
+      "grams": 95
+    },
+    "nutritionPer100g": {
+      "calories": 143,
+      "protein": 13.2,
+      "carbs": 6.4,
+      "fat": 7.2,
+      "fiber": 2.5
+    },
+    "ingredients": [
+      {
+        "name": "فیله ماهی بدون تیغ",
+        "nameEn": "Boneless firm fish fillets",
+        "amount": "۴۵۰ گرم",
+        "amountEn": "450 g"
+      },
+      {
+        "name": "سبزی قلیه (گشنیز فراوان و کمی شنبلیله)",
+        "nameEn": "Cilantro & fenugreek",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "تمر هندی صاف‌شده",
+        "nameEn": "Strained tamarind pulp",
+        "amount": "نصف بسته",
+        "amountEn": "1/2 pack"
+      },
+      {
+        "name": "سیر و پیاز",
+        "nameEn": "Garlic & onion",
+        "amount": "۱ پیاز و ۶ حبه سیر",
+        "amountEn": "1 onion & 6 cloves"
+      },
+      {
+        "name": "فلفل قرمز تند و زردچوبه",
+        "nameEn": "Red chili & turmeric",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "پیاز و سیر فراوان را با زردچوبه و فلفل قرمز تفت دهید.",
+      "سبزی خردشده (۹۰٪ گشنیز و ۱۰٪ شنبلیله) را اضافه کرده و خوب سرخ کنید تا رنگش تیره شود.",
+      "عصاره تمر هندی صاف‌شده و ۲ لیوان آب اضافه کنید و ۲۰ دقیقه بپزید تا جا بیفتد.",
+      "تکه‌های ماهی مزه‌دارشده را آرام در خورشت بگذارید و ۱۵ دقیقه بدون هم زدن بپزید تا ماهی وا نرود."
+    ],
+    "stepsEn": [
+      "Sauté chopped onion and plenty of garlic with turmeric and red chili.",
+      "Add chopped cilantro and fenugreek; fry thoroughly until dark and fragrant.",
+      "Stir in strained tamarind juice and 2 cups water; simmer 20 minutes.",
+      "Nestle seasoned fish fillets into the stew and simmer gently 15 minutes without stirring."
+    ],
+    "chefNote": "نسبت شنبلیله نباید زیاد باشد (حدود ۱ به ۱۰ نسبت به گشنیز) وگرنه خورشت تلخ می‌شود.",
+    "chefNoteEn": "Keep fenugreek to ~10% of the cilantro so the stew stays aromatic and never bitter.",
+    "economicTip": "فیله ماهی قزل‌آلا یا تیلاپیا جایگزین اقتصادی‌تری برای ماهی سنگسر و هامور است.",
+    "economicTipEn": "Trout or tilapia fillets make a great budget-friendly alternative to Gulf fish.",
+    "substitutes": [
+      "در صورت نداشتن تمر هندی از ترکیب رب انار و آبلیمو استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Mix pomegranate molasses and lime juice if tamarind isn't on hand."
+    ],
+    "visualPalette": [
+      "#14532d",
+      "#3f6212",
+      "#b91c1c"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 124,
+    "name": "فلافل اصیل اهوازی",
+    "nameEn": "Falafel Ahvazi (Crispy Southern Persian Chickpea Fritters)",
+    "category": "محلی خوزستان",
+    "categoryEn": "Khuzestan Regional",
+    "mainIngredients": [
+      "نخود",
+      "پیاز",
+      "سیر",
+      "روغن",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "گوجه",
+      "کاهو",
+      "خیار"
+    ],
+    "timeMinutes": 45,
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 4,
+    "servingWeightGrams": 220,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر ۴ عدد فلافل (۱۴۰ گرم)",
+      "labelEn": "4 Pieces (140g)",
+      "grams": 140
+    },
+    "nutritionPer100g": {
+      "calories": 243,
+      "protein": 8.6,
+      "carbs": 26.5,
+      "fat": 11.4,
+      "fiber": 5.2
+    },
+    "ingredients": [
+      {
+        "name": "نخود خام خیس‌خورده ۲۴ ساعته",
+        "nameEn": "24h soaked raw chickpeas",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "پیاز و سیر",
+        "nameEn": "Onion & garlic",
+        "amount": "۱ پیاز و ۴ حبه سیر",
+        "amountEn": "1 onion & 4 cloves"
+      },
+      {
+        "name": "ادویه فلافل (زیره، تخم گشنیز، فلفل)",
+        "nameEn": "Cumin, coriander, chili",
+        "amount": "۲ قاشق چای‌خوری",
+        "amountEn": "2 tsp"
+      },
+      {
+        "name": "بکینگ پودر و کنجد",
+        "nameEn": "Baking powder & sesame",
+        "amount": "نصف ق چ",
+        "amountEn": "1/2 tsp"
+      },
+      {
+        "name": "نان باگت و ترشی انبه/سس",
+        "nameEn": "Baguette & pickles",
+        "amount": "برای سرو",
+        "amountEn": "For serving"
+      }
+    ],
+    "steps": [
+      "نخود خام خیس‌خورده (نباید پخته باشد!) را همراه پیاز و سیر دو بار چرخ کنید.",
+      "ادویه‌ها، نمک، کمی آب و بکینگ پودر را اضافه کنید و ۳۰ دقیقه در یخچال استراحت دهید.",
+      "با قالب فلافل یا قاشق شکل دهید و در روغن داغ و عمیق سرخ کنید تا کاملاً طلایی و ترد شود.",
+      "در نان باگت همراه با گوجه‌فرنگی، خیارشور، کاهو و سس انبه سرو کنید."
+    ],
+    "stepsEn": [
+      "Grind 24-hour soaked RAW (never boiled) chickpeas twice with onion and garlic.",
+      "Mix in cumin, coriander, chili, salt, baking powder, and a splash of water; chill 30 min.",
+      "Shape into patties and deep-fry in hot oil until deeply golden and crispy.",
+      "Serve in warm baguette with tomato, lettuce, pickles, and mango amba sauce."
+    ],
+    "chefNote": "مهم‌ترین راز ترد شدن فلافل اهوازی استفاده از نخود خام خیس‌خورده (نه پخته) است.",
+    "chefNoteEn": "Always use soaked raw chickpeas—boiled chickpeas will fall apart in the oil.",
+    "economicTip": "فوق‌العاده ارزان، پُرپروتئین و مناسب برای شام خانوادگی یا دانشجویی.",
+    "economicTipEn": "Ultra-affordable, high-protein, and ideal for students or family dinner.",
+    "substitutes": [
+      "می‌توانید در هواپز (Air Fryer) با اسپری روغن نسخه رژیمی آن را بپزید."
+    ],
+    "substitutesEn": [
+      "Air-fry with light oil spray for a low-fat version."
+    ],
+    "visualPalette": [
+      "#b45309",
+      "#d97706",
+      "#16a34a"
+    ],
+    "dishStyle": "sandwich",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 125,
+    "name": "قلیه میگو/ماهی بوشهری",
+    "nameEn": "Ghalieh Bushehri (Bushehr Tamarind & Spice Seafood Stew)",
+    "category": "محلی بوشهر",
+    "categoryEn": "Bushehr Regional",
+    "mainIngredients": [
+      "ماهی",
+      "سبزی",
+      "سیر",
+      "پیاز",
+      "رب",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج"
+    ],
+    "timeMinutes": 60,
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۰ گرم)",
+      "labelEn": "1 Ladle (90g)",
+      "grams": 90
+    },
+    "nutritionPer100g": {
+      "calories": 144,
+      "protein": 13.8,
+      "carbs": 7.0,
+      "fat": 6.8,
+      "fiber": 2.4
+    },
+    "ingredients": [
+      {
+        "name": "میگو پاک‌شده یا ماهی تکه‌ای",
+        "nameEn": "Cleaned shrimp or fish",
+        "amount": "۴۰۰ گرم",
+        "amountEn": "400 g"
+      },
+      {
+        "name": "گشنیز و شنبلیله ساطوری",
+        "nameEn": "Cilantro & fenugreek",
+        "amount": "۳۰۰ گرم",
+        "amountEn": "300 g"
+      },
+      {
+        "name": "رب گوجه و تمر هندی",
+        "nameEn": "Tomato paste & tamarind",
+        "amount": "۱ ق غ رب + تمر هندی",
+        "amountEn": "1 tbsp paste + tamarind"
+      },
+      {
+        "name": "سیر و پیاز فراوان",
+        "nameEn": "Garlic & onion",
+        "amount": "۱ پیاز و ۵ حبه سیر",
+        "amountEn": "1 onion & 5 cloves"
+      }
+    ],
+    "steps": [
+      "پیاز و سیر را سرخ کنید، سپس رب گوجه، زردچوبه و ادویه ماهی را تفت دهید.",
+      "سبزی خردشده را خوب سرخ کنید و شیره تمر هندی و آب را اضافه کنید تا ۲۰ دقیقه بجوشد.",
+      "میگو یا ماهی را اضافه کنید و فقط ۱۰ تا ۱۲ دقیقه بپزید تا سفت نشود.",
+      "همراه با برنج دمی یا کته جنوبی سرو کنید."
+    ],
+    "stepsEn": [
+      "Sauté onion and garlic, then fry tomato paste, turmeric, and fish spices.",
+      "Add chopped herbs, fry well, then pour in strained tamarind and water; simmer 20 min.",
+      "Add shrimp or fish chunks and cook just 10–12 minutes so seafood stays tender.",
+      "Serve steaming hot over steamed rice."
+    ],
+    "chefNote": "پخت زیاد میگو آن را لاستیکی می‌کند؛ فقط ۱۰ دقیقه در سس جوشان کافی است.",
+    "chefNoteEn": "Never overcook shrimp—10 minutes in the simmering sauce keeps it juicy and tender.",
+    "economicTip": "استفاده از فیله ماهی به‌جای میگو هزینه این غذا را به نصف می‌رساند.",
+    "economicTipEn": "Using fish fillets instead of shrimp cuts the cost in half.",
+    "substitutes": [
+      "ادویه کاری و فلفل سیاه طعم اصیل بوشهری را کامل می‌کند."
+    ],
+    "substitutesEn": [
+      "A pinch of curry powder completes the authentic Bushehri spice profile."
+    ],
+    "visualPalette": [
+      "#7c2d12",
+      "#14532d",
+      "#ea580c"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 126,
+    "name": "دمی ماهی (لخ‌لخ) جنوبی",
+    "nameEn": "Dami Mahi / Lakh-Lakh (Southern Spiced Fish Pilaf)",
+    "category": "محلی بوشهر",
+    "categoryEn": "Bushehr Regional",
+    "mainIngredients": [
+      "برنج",
+      "ماهی",
+      "پیاز",
+      "سیر",
+      "سبزی",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "رب"
+    ],
+    "timeMinutes": 65,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 330,
+    "customUnit": {
+      "id": "scoop",
+      "labelFa": "هر کفگیر (۱۲۰ گرم)",
+      "labelEn": "1 Scoop (120g)",
+      "grams": 120
+    },
+    "nutritionPer100g": {
+      "calories": 189,
+      "protein": 11.2,
+      "carbs": 23.0,
+      "fat": 5.8,
+      "fiber": 1.5
+    },
+    "ingredients": [
+      {
+        "name": "برنج خیس‌خورده",
+        "nameEn": "Soaked basmati rice",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "فیله ماهی بدون تیغ",
+        "nameEn": "Boneless fish fillets",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "سبزی معطر (گشنیز و شوید)",
+        "nameEn": "Cilantro & dill",
+        "amount": "۱.۵ پیمانه",
+        "amountEn": "1.5 cups"
+      },
+      {
+        "name": "پیاز، سیر، تمر هندی و ادویه ماهی",
+        "nameEn": "Onion, garlic, tamarind & spices",
+        "amount": "۱ پیاز و ۴ حبه سیر",
+        "amountEn": "1 onion & 4 cloves"
+      }
+    ],
+    "steps": [
+      "پیاز و سیر را تفت دهید و تکه‌های ماهی را با ادویه ماهی و زردچوبه ۵ دقیقه سرخ کنید.",
+      "سبزی خردشده و ۲ قاشق عصاره تمر هندی را اضافه کنید و ۲ دقیقه تفت دهید.",
+      "برنج خیس‌خورده و آب را روی مواد بریزید تا آب برنج کشیده شود.",
+      "دم‌کنی بگذارید و ۳۰ دقیقه با حرارت ملایم دم بیندازید."
+    ],
+    "stepsEn": [
+      "Sauté onion and garlic, then sear seasoned fish chunks with turmeric for 5 minutes.",
+      "Add chopped cilantro, dill, and 2 tbsp tamarind extract; stir gently.",
+      "Add soaked rice and water; cook until liquid absorbs.",
+      "Cover with a wrapped lid and steam gently for 30 minutes."
+    ],
+    "chefNote": "چون همه مواد به صورت دمی در یک قابلمه می‌پزند، عطر ماهی و ادویه کاملاً به خورد برنج می‌رود.",
+    "chefNoteEn": "Cooking everything one-pot infuses every grain of rice with spiced fish aroma.",
+    "economicTip": "می‌توانید این پلوی معطر را با تن ماهی هم در ۲۰ دقیقه آماده کنید.",
+    "economicTipEn": "Swap fresh fish for canned tuna for a 20-minute weeknight version.",
+    "substitutes": [
+      "به‌جای ماهی تازه می‌توان از دو قوطی تن ماهی استفاده کرد."
+    ],
+    "substitutesEn": [
+      "Two cans of tuna make an easy, budget-friendly substitute."
+    ],
+    "visualPalette": [
+      "#b45309",
+      "#15803d",
+      "#fef3c7"
+    ],
+    "dishStyle": "rice",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 127,
+    "name": "هواری ماهی بندری",
+    "nameEn": "Havari Mahi (Hormozgan Spiced Fish & Herb Rice)",
+    "category": "محلی هرمزگان",
+    "categoryEn": "Hormozgan Regional",
+    "mainIngredients": [
+      "برنج",
+      "ماهی",
+      "پیاز",
+      "سیر",
+      "سبزی",
+      "گوجه",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "رب"
+    ],
+    "timeMinutes": 65,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 330,
+    "customUnit": {
+      "id": "scoop",
+      "labelFa": "هر کفگیر (۱۲۰ گرم)",
+      "labelEn": "1 Scoop (120g)",
+      "grams": 120
+    },
+    "nutritionPer100g": {
+      "calories": 188,
+      "protein": 11.0,
+      "carbs": 23.5,
+      "fat": 5.6,
+      "fiber": 1.6
+    },
+    "ingredients": [
+      {
+        "name": "برنج",
+        "nameEn": "Basmati rice",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "فیله ماهی",
+        "nameEn": "Fish fillets",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "گوجه‌فرنگی خردشده و گشنیز",
+        "nameEn": "Chopped tomatoes & cilantro",
+        "amount": "۲ گوجه و ۱ پیمانه گشنیز",
+        "amountEn": "2 tomatoes & 1 cup cilantro"
+      },
+      {
+        "name": "پیاز، سیر، لیموعمانی و ادویه بندری",
+        "nameEn": "Onion, garlic, dried lime & spices",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "پیاز و سیر فراوان را با ادویه بندری، زردچوبه و فلفل سرخ کنید.",
+      "گوجه‌فرنگی خردشده و گشنیز را اضافه کنید تا سس معطری شکل بگیرد.",
+      "تکه‌های ماهی را در سس تفت داده، سپس برنج و آب را اضافه کنید و مانند کته بپزید.",
+      "۳۰ دقیقه روی شعله ملایم دم بیندازید و با لیموترش تازه سرو کنید."
+    ],
+    "stepsEn": [
+      "Fry plenty of onion and garlic with Bandari spices, turmeric, and chili.",
+      "Add chopped tomatoes and fresh cilantro to build an aromatic base.",
+      "Fold in fish fillets, then add rice and water; cook until absorbed.",
+      "Steam 30 minutes over low heat and serve with fresh lime wedges."
+    ],
+    "chefNote": "پودر لیموعمانی و گشنیز تازه عطر منحصربه‌فرد هواری هرمزگان را می‌سازند.",
+    "chefNoteEn": "Ground dried lime and fresh cilantro give Hormozgan's Havari its coastal aroma.",
+    "economicTip": "یک غذای کامل در یک قابلمه با حداقل ظرف شستن.",
+    "economicTipEn": "A complete one-pot coastal meal with minimal cleanup.",
+    "substitutes": [
+      "می‌توانید همین دستور را با مرغ (هواری مرغ) هم بپزید."
+    ],
+    "substitutesEn": [
+      "Works wonderfully with diced chicken (Havari Morgh) as well."
+    ],
+    "visualPalette": [
+      "#c2410c",
+      "#15803d",
+      "#facc15"
+    ],
+    "dishStyle": "rice",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 128,
+    "name": "خورشت خلال بادام کرمانشاهی",
+    "nameEn": "Khoresh Khelal (Kermanshah Saffron Slivered Almond Stew)",
+    "category": "محلی کرمانشاه",
+    "categoryEn": "Kermanshah Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "پیاز",
+      "رب",
+      "زرشک",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "برنج"
+    ],
+    "timeMinutes": 105,
+    "prepMinutes": 20,
+    "cookMinutes": 85,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 270,
+    "customUnit": {
+      "id": "ladle",
+      "labelFa": "هر ملاقه (۹۰ گرم)",
+      "labelEn": "1 Ladle (90g)",
+      "grams": 90
+    },
+    "nutritionPer100g": {
+      "calories": 190,
+      "protein": 13.6,
+      "carbs": 8.2,
+      "fat": 11.4,
+      "fiber": 2.0
+    },
+    "ingredients": [
+      {
+        "name": "گوشت خورشتی ریزخردشده",
+        "nameEn": "Finely diced lamb/beef",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "خلال بادام خیسانده در گلاب و زعفران",
+        "nameEn": "Slivered almonds in rosewater & saffron",
+        "amount": "۱۰۰ گرم",
+        "amountEn": "100 g"
+      },
+      {
+        "name": "زرشک سیاه یا قرمز",
+        "nameEn": "Black or red barberries",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "رب گوجه، پیاز و لیموعمانی",
+        "nameEn": "Tomato paste, onion & dried lime",
+        "amount": "۲ ق غ رب و ۱ پیاز",
+        "amountEn": "2 tbsp paste & 1 onion"
+      }
+    ],
+    "steps": [
+      "گوشت‌های خیلی ریز خردشده را با پیازداغ، زردچوبه و چوب دارچین تفت دهید و با آب ۱ ساعت بپزید.",
+      "رب گوجه را جدا تفت دهید و همراه با لیموعمانی به خورشت اضافه کنید.",
+      "خلال بادام خیس‌خورده در گلاب و زعفران را اضافه کنید و ۲۰ دقیقه دیگر بپزید.",
+      "زرشک تفت‌داده‌شده را در ۵ دقیقه آخر اضافه کنید تا رنگ خورشت تیره نشود."
+    ],
+    "stepsEn": [
+      "Sauté tiny diced meat with onion, turmeric, and cinnamon; simmer 1 hour until tender.",
+      "Fry tomato paste separately and stir in with pierced dried limes.",
+      "Add saffron- and rosewater-soaked slivered almonds and simmer 20 more minutes.",
+      "Fold in lightly sautéed barberries during the last 5 minutes."
+    ],
+    "chefNote": "خیساندن خلال بادام در گلاب و زعفران و ریز خرد کردن گوشت، نشانه‌های اصالت خورشت خلال کرمانشاهی است.",
+    "chefNoteEn": "Soaking almonds in saffron and rosewater and cutting the meat extra small make it authentic.",
+    "economicTip": "استفاده از زرشک قرمز معمولی به‌جای زرشک سیاه بسیار به‌صرفه‌تر و در دسترس‌تر است.",
+    "economicTipEn": "Regular red barberries are an easy, affordable swap for rare black barberries.",
+    "substitutes": [
+      "کمی روغن حیوانی در پایان، عطر کرمانشاهی آن را دوچندان می‌کند."
+    ],
+    "substitutesEn": [
+      "A teaspoon of ghee at the end enhances the Kermanshahi aroma."
+    ],
+    "visualPalette": [
+      "#991b1b",
+      "#d97706",
+      "#facc15"
+    ],
+    "dishStyle": "stew",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 129,
+    "name": "کلانه کردی (نان پیازچه تنوری)",
+    "nameEn": "Kalaneh (Kurdish Stuffed Scallion Flatbread)",
+    "category": "محلی کردستان",
+    "categoryEn": "Kurdistan Regional",
+    "mainIngredients": [
+      "آرد",
+      "سبزی",
+      "کره"
+    ],
+    "optionalIngredients": [
+      "ماست",
+      "پنیر"
+    ],
+    "timeMinutes": 45,
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 3,
+    "servingWeightGrams": 210,
+    "customUnit": {
+      "id": "piece",
+      "labelFa": "هر عدد کلانه (۲۱۰ گرم)",
+      "labelEn": "1 Flatbread (210g)",
+      "grams": 210
+    },
+    "nutritionPer100g": {
+      "calories": 218,
+      "protein": 6.5,
+      "carbs": 34.0,
+      "fat": 6.2,
+      "fiber": 2.8
+    },
+    "ingredients": [
+      {
+        "name": "آرد گندم",
+        "nameEn": "Wheat flour",
+        "amount": "۲ پیمانه",
+        "amountEn": "2 cups"
+      },
+      {
+        "name": "پیازچه یا تره خردشده فراوان",
+        "nameEn": "Chopped scallions or chives",
+        "amount": "۳ پیمانه",
+        "amountEn": "3 cups"
+      },
+      {
+        "name": "کره یا روغن حیوانی",
+        "nameEn": "Butter or ghee",
+        "amount": "۳ قاشق غذاخوری",
+        "amountEn": "3 tbsp"
+      },
+      {
+        "name": "آب ولرم و نمک",
+        "nameEn": "Warm water & salt",
+        "amount": "دو سوم پیمانه",
+        "amountEn": "2/3 cup"
+      }
+    ],
+    "steps": [
+      "آرد، نمک و آب ولرم را ورز دهید تا خمیر لطیفی شود و ۲۰ دقیقه استراحت دهید.",
+      "خمیر را به چانه‌های کوچک تقسیم کرده و بسیار نازک باز کنید.",
+      "روی نیمی از خمیر پیازچه خردشده و کمی نمک بریزید و نیمه دیگر را رویش تا بزنید.",
+      "روی تابه داغ بدون روغن هر دو طرف را برشته کنید و بلافاصله با کره چرب کرده و با دوغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Knead flour, salt, and warm water into a smooth dough; rest 20 minutes.",
+      "Roll small dough balls paper-thin into circles.",
+      "Spread chopped scallions over half the circle and fold the other half over.",
+      "Cook on a dry hot griddle until blistered on both sides, brush immediately with butter, and serve with doogh."
+    ],
+    "chefNote": "چرب کردن کلانه با کره بلافاصله بعد از برداشتن از روی تابه، آن را نرم و بی‌نهایت خوش‌عطر می‌کند.",
+    "chefNoteEn": "Brushing with melted butter the second it comes off the griddle keeps Kalaneh soft and fragrant.",
+    "economicTip": "یکی از ارزان‌ترین و لذیذترین غذاهای سنتی ایران تنها با ۳ ماده اولیه.",
+    "economicTipEn": "One of Iran's most delicious budget meals using just 3 simple ingredients.",
+    "substitutes": [
+      "می‌توانید کمی پنیر رنده‌شده هم کنار پیازچه داخل کلانه بریزید."
+    ],
+    "substitutesEn": [
+      "Add crumbled feta or mozzarella inside with the scallions for a cheesy twist."
+    ],
+    "visualPalette": [
+      "#d97706",
+      "#16a34a",
+      "#fef3c7"
+    ],
+    "dishStyle": "sandwich",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
+  },
+  {
+    "id": 130,
+    "name": "آش شولی یزدی",
+    "nameEn": "Ash Shooli (Yazdi Beet, Herb & Lentil Soup)",
+    "category": "محلی یزد",
+    "categoryEn": "Yazd Regional",
+    "mainIngredients": [
+      "عدس",
+      "سبزی",
+      "اسفناج",
+      "پیاز",
+      "آرد",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "سیر"
+    ],
+    "timeMinutes": 65,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 4,
+    "servingWeightGrams": 300,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۳۰۰ گرم)",
+      "labelEn": "1 Bowl (300g)",
+      "grams": 300
+    },
+    "nutritionPer100g": {
+      "calories": 101,
+      "protein": 4.8,
+      "carbs": 14.5,
+      "fat": 2.6,
+      "fiber": 3.9
+    },
+    "ingredients": [
+      {
+        "name": "عدس",
+        "nameEn": "Brown lentils",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "سبزی آش و اسفناج",
+        "nameEn": "Herbs & spinach",
+        "amount": "۳۰۰ گرم",
+        "amountEn": "300 g"
+      },
+      {
+        "name": "چغندر (لبو) خلالی (اختیاری)",
+        "nameEn": "Sliced beet (optional)",
+        "amount": "۱ عدد",
+        "amountEn": "1"
+      },
+      {
+        "name": "آرد و سرکه",
+        "nameEn": "Flour & vinegar",
+        "amount": "۳ ق غ آرد + ۳ ق غ سرکه",
+        "amountEn": "3 tbsp flour + 3 tbsp vinegar"
+      },
+      {
+        "name": "پیازداغ و نعناع‌داغ",
+        "nameEn": "Fried onion & mint",
+        "amount": "۱ پیاز بزرگ",
+        "amountEn": "1 large onion"
+      }
+    ],
+    "steps": [
+      "عدس (و در فصل پاییز و زمستان چغندر خلالی) را با آب بپزید تا نرم شود.",
+      "سبزی خردشده و اسفناج را اضافه کنید و ۱۵ دقیقه بپزید.",
+      "آرد را در آب سرد حل کرده و کم‌کم به آش بیفزایید تا لعاب نرم و یکدستی بگیرد.",
+      "در ۵ دقیقه آخر سرکه، پیازداغ و نعناع‌داغ را اضافه کنید و داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer lentils (and sliced beet if in season) until tender.",
+      "Stir in chopped herbs and spinach; cook 15 minutes.",
+      "Whisk flour with cold water and stir gradually into the pot until velvety.",
+      "Finish with vinegar, crispy fried onions, and mint oil."
+    ],
+    "chefNote": "چاشنی اصلی آش شولی یزد، سرکه (یا رب انار) در لحظه آخر است که طعمی ملس و دلچسب می‌دهد.",
+    "chefNoteEn": "A splash of vinegar (or pomegranate molasses) right at the end gives Shooli its Yazdi tang.",
+    "economicTip": "بسیار ارزان، گیاهی، کم‌کالری و مناسب روزهای سرد و سرماخوردگی.",
+    "economicTipEn": "Ultra-affordable, vegan, low-calorie, and soothing in cold weather.",
+    "substitutes": [
+      "به‌جای سرکه می‌توانید از رب انار ملس استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use pomegranate molasses in place of vinegar if preferred."
+    ],
+    "visualPalette": [
+      "#881337",
+      "#15803d",
+      "#f59e0b"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 131,
+    "name": "بزقرمه کرمانی",
+    "nameEn": "Bozghormeh Kermani (Kerman Chickpea, Lamb & Kashk Mash)",
+    "category": "محلی کرمان",
+    "categoryEn": "Kerman Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "نخود",
+      "کشک",
+      "پیاز",
+      "سیر",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "نان"
+    ],
+    "timeMinutes": 110,
+    "prepMinutes": 20,
+    "cookMinutes": 90,
+    "budgetLevel": "متوسط",
+    "difficulty": "متوسط",
+    "baseServings": 3,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۲۶۰ گرم)",
+      "labelEn": "1 Bowl (260g)",
+      "grams": 260
+    },
+    "nutritionPer100g": {
+      "calories": 172,
+      "protein": 13.2,
+      "carbs": 12.8,
+      "fat": 7.6,
+      "fiber": 3.4
+    },
+    "ingredients": [
+      {
+        "name": "گوشت گردن یا ماهیچه",
+        "nameEn": "Lamb neck or shank",
+        "amount": "۳۰۰ گرم",
+        "amountEn": "300 g"
+      },
+      {
+        "name": "نخود خیس‌خورده",
+        "nameEn": "Soaked chickpeas",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "کشک غلیظ",
+        "nameEn": "Thick kashk",
+        "amount": "نصف پیمانه",
+        "amountEn": "1/2 cup"
+      },
+      {
+        "name": "پیاز، سیر و زعفران",
+        "nameEn": "Onion, garlic & saffron",
+        "amount": "۱ پیاز و ۳ حبه سیر",
+        "amountEn": "1 onion & 3 cloves"
+      }
+    ],
+    "steps": [
+      "گوشت و نخود خیس‌خورده را با پیاز، سیر و زردچوبه حدود ۷۵ دقیقه بپزید تا کاملاً نرم شوند.",
+      "آب اضافی را جدا کنید و گوشت و نخود را با گوشت‌کوب کاملاً بکوبید تا یکدست و کش‌دار شود.",
+      "کشک سابیده و زعفران را اضافه کرده و ۱۰ دقیقه روی شعله ملایم هم بزنید.",
+      "با نعناع‌داغ، سیرداغ و پیازداغ تزیین و با نان گرم سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer lamb and soaked chickpeas with onion, garlic, and turmeric for 75 minutes until very tender.",
+      "Drain excess broth and mash meat and chickpeas together until smooth and cohesive.",
+      "Stir in kashk and saffron over low heat for 10 minutes.",
+      "Top with mint oil, fried garlic, and crispy onions; serve with warm bread."
+    ],
+    "chefNote": "هرچه گوشت و نخود داغ‌تر کوبیده شوند، بزقرمه بافت نرم‌تر و مجلسی‌تری پیدا می‌کند.",
+    "chefNoteEn": "Mashing while piping hot yields the smoothest, creamiest Bozghormeh.",
+    "economicTip": "سرشار از پروتئین و انرژی؛ برای نسخه اقتصادی‌تر می‌توان نسبت نخود را بیشتر کرد.",
+    "economicTipEn": "Packed with protein; increase chickpeas for a more budget-friendly version.",
+    "substitutes": [
+      "با نان سنگک و ترشی لیته ترکیبی بی‌نظیر می‌سازد."
+    ],
+    "substitutesEn": [
+      "Pairs wonderfully with Sangak bread and Persian pickled vegetables."
+    ],
+    "visualPalette": [
+      "#d6d3d1",
+      "#78350f",
+      "#15803d"
+    ],
+    "dishStyle": "dip",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 132,
+    "name": "قیمه نثار قزوین",
+    "nameEn": "Gheimeh Nesar (Qazvin Jeweled Saffron Meat & Rice)",
+    "category": "محلی قزوین",
+    "categoryEn": "Qazvin Regional",
+    "mainIngredients": [
+      "برنج",
+      "گوشت خورشتی",
+      "پیاز",
+      "رب",
+      "زرشک",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "کره"
+    ],
+    "timeMinutes": 100,
+    "prepMinutes": 25,
+    "cookMinutes": 75,
+    "budgetLevel": "آزاد",
+    "difficulty": "متوسط",
+    "baseServings": 4,
+    "servingWeightGrams": 340,
+    "customUnit": {
+      "id": "scoop",
+      "labelFa": "هر کفگیر (۱۲۵ گرم)",
+      "labelEn": "1 Scoop (125g)",
+      "grams": 125
+    },
+    "nutritionPer100g": {
+      "calories": 210,
+      "protein": 10.5,
+      "carbs": 24.8,
+      "fat": 7.6,
+      "fiber": 1.5
+    },
+    "ingredients": [
+      {
+        "name": "برنج ایرانی",
+        "nameEn": "Persian basmati rice",
+        "amount": "۲.۵ پیمانه",
+        "amountEn": "2.5 cups"
+      },
+      {
+        "name": "گوشت خورشتی ریز",
+        "nameEn": "Finely diced lamb/beef",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "زرشک، خلال بادام و خلال پسته",
+        "nameEn": "Barberries, slivered almonds & pistachios",
+        "amount": "نصف پیمانه مخلوط",
+        "amountEn": "1/2 cup mixed"
+      },
+      {
+        "name": "رب گوجه، پیاز، هل، دارچین و زعفران",
+        "nameEn": "Tomato paste, onion, cardamom, cinnamon, saffron",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "گوشت ریزخردشده را با پیازداغ، رب گوجه، هل، دارچین و زعفران بپزید تا کاملاً نرم و کم‌آب شود.",
+      "زرشک، خلال بادام، خلال پسته و کمی خلال پرتقال شیرین‌شده را جداگانه در کره تفت دهید.",
+      "برنج را آبکش کرده و با عطر گلاب و زعفران دم بیندازید.",
+      "روی دیس برنج زعفرانی، مایه گوشت و مخلوط رنگارنگ خلال‌ها و زرشک را بچینید."
+    ],
+    "stepsEn": [
+      "Simmer finely diced meat with fried onion, tomato paste, cardamom, cinnamon, and saffron until tender and thick.",
+      "Lightly sauté barberries, slivered almonds, pistachios, and candied orange peel in butter.",
+      "Steam Persian rice infused with saffron and a hint of rosewater.",
+      "Crown the saffron rice platter with the spiced meat and jeweled nut-barberry garnish."
+    ],
+    "chefNote": "عطر هل، دارچین، گلاب و خلال پوست پرتقال، امضای اصلی قیمه نثار قزوین است.",
+    "chefNoteEn": "Cardamom, cinnamon, rosewater, and sweet orange peel are the signature notes of Qazvin.",
+    "economicTip": "می‌توانید فقط از زرشک و خلال بادام (بدون پسته) استفاده کنید تا هزینه پایین‌تر بیاید.",
+    "economicTipEn": "Skip pistachios and use almonds + barberries to keep costs reasonable.",
+    "substitutes": [
+      "در صورت نداشتن خلال پرتقال، کمی رنده پوست پرتقال تازه عالی است."
+    ],
+    "substitutesEn": [
+      "Fresh grated orange zest works if candied peel is unavailable."
+    ],
+    "visualPalette": [
+      "#b91c1c",
+      "#f59e0b",
+      "#15803d"
+    ],
+    "dishStyle": "rice",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 133,
+    "name": "آبگوشت بزباش همدانی",
+    "nameEn": "Bozbash Hamedani (Hamedan Herb & Bean Lamb Stew)",
+    "category": "محلی همدان",
+    "categoryEn": "Hamedan Regional",
+    "mainIngredients": [
+      "گوشت خورشتی",
+      "لوبیا",
+      "سبزی",
+      "سیب‌زمینی",
+      "پیاز"
+    ],
+    "optionalIngredients": [
+      "نان"
+    ],
+    "timeMinutes": 130,
+    "prepMinutes": 20,
+    "cookMinutes": 110,
+    "budgetLevel": "متوسط",
+    "difficulty": "آسان",
+    "baseServings": 3,
+    "servingWeightGrams": 330,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۳۳۰ گرم)",
+      "labelEn": "1 Bowl (330g)",
+      "grams": 330
+    },
+    "nutritionPer100g": {
+      "calories": 149,
+      "protein": 9.6,
+      "carbs": 13.8,
+      "fat": 6.2,
+      "fiber": 3.6
+    },
+    "ingredients": [
+      {
+        "name": "گوشت خورشتی با استخوان",
+        "nameEn": "Bone-in lamb/beef",
+        "amount": "۳۵۰ گرم",
+        "amountEn": "350 g"
+      },
+      {
+        "name": "لوبیا سفید یا قرمز خیس‌خورده",
+        "nameEn": "Soaked white or kidney beans",
+        "amount": "۱ پیمانه",
+        "amountEn": "1 cup"
+      },
+      {
+        "name": "سبزی معطر (تره، جعفری، شنبلیله)",
+        "nameEn": "Chopped herbs (chives, parsley, fenugreek)",
+        "amount": "۲۵۰ گرم",
+        "amountEn": "250 g"
+      },
+      {
+        "name": "سیب‌زمینی و لیموعمانی",
+        "nameEn": "Potatoes & dried limes",
+        "amount": "۲ سیب‌زمینی و ۲ لیمو",
+        "amountEn": "2 potatoes & 2 limes"
+      }
+    ],
+    "steps": [
+      "گوشت، پیاز و لوبیای خیس‌خورده را با آب و زردچوبه ۱ ساعت بپزید.",
+      "سبزی خردشده (در صورت تمایل کمی تفت‌داده) و لیموعمانی را اضافه کنید.",
+      "در ۳۰ دقیقه آخر سیب‌زمینی‌های پوست‌کنده و نمک را بیفزایید تا کاملاً جا بیفتد.",
+      "مانند آبگوشت، ابتدا آب آن را تیلیت کرده و سپس گوشت و حبوبات را بکوبید و سرو کنید."
+    ],
+    "stepsEn": [
+      "Simmer bone-in meat, onion, and soaked beans with turmeric for 1 hour.",
+      "Add chopped herbs (lightly sautéed if desired) and pierced dried limes.",
+      "Add peeled potatoes and salt for the final 30 minutes until rich and tender.",
+      "Serve like classic Abgoosht: broth with torn bread first, then mashed meat and beans."
+    ],
+    "chefNote": "سبزی بزباش نباید مانند قورمه‌سبزی زیاد سرخ شود تا رنگ سبز زنده و عطر تازه‌اش حفظ شود.",
+    "chefNoteEn": "Avoid over-frying the herbs so Bozbash retains its bright herbal freshness.",
+    "economicTip": "یک غذای کامل و گرم برای روزهای سرد با ارزش غذایی بسیار بالا.",
+    "economicTipEn": "A hearty, nutrient-dense winter comfort meal.",
+    "substitutes": [
+      "می‌توانید به جای لوبیا سفید از لوبیا چشم‌بلبلی استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Black-eyed peas work nicely in place of white beans."
+    ],
+    "visualPalette": [
+      "#14532d",
+      "#4d7c0f",
+      "#a16207"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": false,
+    "isStudentFriendly": false,
+    "isKidFriendly": false
+  },
+  {
+    "id": 136,
+    "name": "آش ترخینه لرستان",
+    "nameEn": "Ash Tarkhineh (Lorestan Fermented Wheat & Herb Soup)",
+    "category": "محلی لرستان",
+    "categoryEn": "Lorestan Regional",
+    "mainIngredients": [
+      "لوبیا",
+      "عدس",
+      "نخود",
+      "سبزی",
+      "پیاز",
+      "سیر"
+    ],
+    "optionalIngredients": [
+      "روغن",
+      "کشک"
+    ],
+    "timeMinutes": 70,
+    "prepMinutes": 20,
+    "cookMinutes": 50,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 4,
+    "servingWeightGrams": 310,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۳۱۰ گرم)",
+      "labelEn": "1 Bowl (310g)",
+      "grams": 310
+    },
+    "nutritionPer100g": {
+      "calories": 111,
+      "protein": 5.8,
+      "carbs": 16.5,
+      "fat": 2.4,
+      "fiber": 4.4
+    },
+    "ingredients": [
+      {
+        "name": "ترخینه خشک خیس‌خورده (یا بلغور و دوغ)",
+        "nameEn": "Soaked dried tarkhineh",
+        "amount": "۳ قرص (۱۵۰ گرم)",
+        "amountEn": "150 g"
+      },
+      {
+        "name": "حبوبات پخته (عدس، نخود، لوبیا)",
+        "nameEn": "Cooked mixed legumes",
+        "amount": "۱.۵ پیمانه",
+        "amountEn": "1.5 cups"
+      },
+      {
+        "name": "سبزی آش خردشده",
+        "nameEn": "Chopped soup herbs",
+        "amount": "۲۵۰ گرم",
+        "amountEn": "250 g"
+      },
+      {
+        "name": "پیازداغ، سیرداغ و نعناع‌داغ",
+        "nameEn": "Fried onion, garlic & mint",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "ترخینه‌ها را از ۲ ساعت قبل در آب ولرم بخیسانید تا کاملاً باز شوند.",
+      "ترخینه بازشده را همراه حبوبات پخته روی حرارت بگذارید تا به جوش بیاید.",
+      "سبزی خردشده، زردچوبه و فلفل را اضافه کرده و ۳۰ دقیقه با شعله ملایم بپزید تا غلیظ شود.",
+      "با پیازداغ، سیرداغ و نعناع‌داغ فراوان داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Soak dried tarkhineh cakes in warm water for 2 hours until softened.",
+      "Simmer dissolved tarkhineh with cooked legumes until bubbling.",
+      "Add chopped herbs, turmeric, and pepper; simmer gently 30 minutes until thick.",
+      "Garnish generously with fried onion, garlic, and mint oil."
+    ],
+    "chefNote": "آش ترخینه به دلیل تخمیر طبیعی گندم و دوغ، معروف‌ترین غذای سنتی غرب ایران برای فصل سرما و تقویت ایمنی است.",
+    "chefNoteEn": "Naturally fermented wheat and buttermilk make Tarkhineh western Iran's premier cold-weather remedy.",
+    "economicTip": "فوق‌العاده ارزان، گیاهی و بدون نیاز به گوشت.",
+    "economicTipEn": "Inexpensive, vegetarian, and naturally nourishing.",
+    "substitutes": [
+      "اگر ترخینه آماده ندارید، ترکیب بلغور گندم، دوغ ترش و پونه خشک جایگزین خوبی است."
+    ],
+    "substitutesEn": [
+      "Simmer cracked wheat with tangy buttermilk and dried pennyroyal/mint as a home swap."
+    ],
+    "visualPalette": [
+      "#a16207",
+      "#3f6212",
+      "#fef3c7"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 134,
+    "name": "کراهی مرغ بلوچی",
+    "nameEn": "Baluchi Chicken Karahi (Sizzling Tomato & Ginger Wok Chicken)",
+    "category": "محلی سیستان و بلوچستان",
+    "categoryEn": "Sistan & Baluchestan Regional",
+    "mainIngredients": [
+      "مرغ",
+      "گوجه",
+      "سیر",
+      "پیاز",
+      "روغن"
+    ],
+    "optionalIngredients": [
+      "نان",
+      "سبزی"
+    ],
+    "timeMinutes": 45,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "budgetLevel": "اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 3,
+    "servingWeightGrams": 260,
+    "customUnit": {
+      "id": "plate",
+      "labelFa": "هر پرس (۲۶۰ گرم)",
+      "labelEn": "1 Serving (260g)",
+      "grams": 260
+    },
+    "nutritionPer100g": {
+      "calories": 163,
+      "protein": 16.8,
+      "carbs": 5.4,
+      "fat": 8.2,
+      "fiber": 1.4
+    },
+    "ingredients": [
+      {
+        "name": "تکه‌های مرغ با استخوان یا بدون استخوان",
+        "nameEn": "Chicken pieces",
+        "amount": "۵۰۰ گرم",
+        "amountEn": "500 g"
+      },
+      {
+        "name": "گوجه‌فرنگی رسیده خردشده",
+        "nameEn": "Ripe chopped tomatoes",
+        "amount": "۴ عدد",
+        "amountEn": "4"
+      },
+      {
+        "name": "سیر و زنجبیل تازه",
+        "nameEn": "Fresh garlic & ginger",
+        "amount": "۴ حبه سیر + ۱ تکه زنجبیل",
+        "amountEn": "4 cloves + 1 inch ginger"
+      },
+      {
+        "name": "فلفل سبز تند، گشنیز و ادویه کاری",
+        "nameEn": "Green chili, cilantro & spices",
+        "amount": "به میزان لازم",
+        "amountEn": "To taste"
+      }
+    ],
+    "steps": [
+      "مرغ را در تابه گود داغ با روغن، نمک و سیر و زنجبیل ۱۰ دقیقه تفت دهید تا طلایی شود.",
+      "گوجه‌فرنگی‌های خردشده را اضافه کرده و در تابه را ببندید تا گوجه کاملاً له و سسی شود.",
+      "پودر تخم گشنیز، زیره، فلفل سیاه و فلفل سبز تند را اضافه کرده و با حرارت بالا سس را به روغن بیندازید.",
+      "در لحظه آخر زنجبیل خلالی و گشنیز تازه بپاشید و با نان داغ سرو کنید."
+    ],
+    "stepsEn": [
+      "Sear chicken pieces in a hot wok/skillet with oil, salt, garlic, and ginger for 10 minutes.",
+      "Add chopped ripe tomatoes, cover, and cook until collapsed into a rich sauce.",
+      "Stir in ground coriander, cumin, black pepper, and green chili; reduce over high heat until glossy.",
+      "Garnish with julienned ginger and fresh cilantro; serve hot with flatbread."
+    ],
+    "chefNote": "در کراهی بلوچی آب اضافه نمی‌کنند؛ سس غلیظ فقط از آب طبیعی گوجه‌فرنگی‌های رسیده درست می‌شود.",
+    "chefNoteEn": "Never add water—authentic Karahi builds its intense sauce purely from ripe tomatoes.",
+    "economicTip": "غذایی بسیار خوش‌عطر، سریع و بدون نیاز به مواد گران‌قیمت.",
+    "economicTipEn": "Fast, intensely flavorful, and uses everyday affordable ingredients.",
+    "substitutes": [
+      "اگر غذای تند دوست ندارید، از فلفل دلمه‌ای به‌جای فلفل تند استفاده کنید."
+    ],
+    "substitutesEn": [
+      "Use bell pepper instead of green chili for a mild version."
+    ],
+    "visualPalette": [
+      "#b91c1c",
+      "#ea580c",
+      "#16a34a"
+    ],
+    "dishStyle": "skillet",
+    "isVegetarian": false,
+    "isStudentFriendly": true,
+    "isKidFriendly": false
+  },
+  {
+    "id": 135,
+    "name": "اوجیزک سیستانی",
+    "nameEn": "Ojizak Sistani (Sistan Spiced Potato & Tomato Broth)",
+    "category": "محلی سیستان و بلوچستان",
+    "categoryEn": "Sistan & Baluchestan Regional",
+    "mainIngredients": [
+      "سیب‌زمینی",
+      "پیاز",
+      "گوجه",
+      "روغن",
+      "نان"
+    ],
+    "optionalIngredients": [
+      "تخم‌مرغ",
+      "سیر"
+    ],
+    "timeMinutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "budgetLevel": "خیلی اقتصادی",
+    "difficulty": "آسان",
+    "baseServings": 2,
+    "servingWeightGrams": 280,
+    "customUnit": {
+      "id": "bowl",
+      "labelFa": "هر کاسه (۲۸۰ گرم)",
+      "labelEn": "1 Bowl (280g)",
+      "grams": 280
+    },
+    "nutritionPer100g": {
+      "calories": 107,
+      "protein": 2.8,
+      "carbs": 13.5,
+      "fat": 4.6,
+      "fiber": 2.2
+    },
+    "ingredients": [
+      {
+        "name": "سیب‌زمینی مکعبی درشت",
+        "nameEn": "Chunked potatoes",
+        "amount": "۳ عدد",
+        "amountEn": "3"
+      },
+      {
+        "name": "پیاز خلالی",
+        "nameEn": "Sliced onion",
+        "amount": "۱ عدد بزرگ",
+        "amountEn": "1 large"
+      },
+      {
+        "name": "گوجه‌فرنگی خردشده",
+        "nameEn": "Chopped tomatoes",
+        "amount": "۲ عدد",
+        "amountEn": "2"
+      },
+      {
+        "name": "ادویه آچار سیستانی یا زردچوبه و گشنیز",
+        "nameEn": "Turmeric, coriander & chili",
+        "amount": "۱ قاشق چای‌خوری",
+        "amountEn": "1 tsp"
+      }
+    ],
+    "steps": [
+      "پیاز خلالی را در روغن تفت دهید تا طلایی شود و زردچوبه و ادویه بزنید.",
+      "گوجه‌فرنگی خردشده را اضافه کنید و ۵ دقیقه تفت دهید تا نرم شود.",
+      "سیب‌زمینی‌های درشت و ۲.۵ لیوان آب اضافه کنید و ۲۰ دقیقه بپزید تا سیب‌زمینی نرم و آب آن کمی غلیظ شود.",
+      "با نان محلی تیلیت کنید و همراه با پیاز و سبزی میل کنید."
+    ],
+    "stepsEn": [
+      "Sauté sliced onion in oil until golden, then add turmeric and ground coriander.",
+      "Stir in chopped tomatoes and cook 5 minutes until softened.",
+      "Add chunked potatoes and 2.5 cups water; simmer 20 minutes until potatoes are tender.",
+      "Serve piping hot over torn flatbread."
+    ],
+    "chefNote": "چند تکه از سیب‌زمینی پخته را با پشت قاشق له کنید تا آب اوجیزک لعاب‌دار و خوشمزه شود.",
+    "chefNoteEn": "Lightly mash a few potato chunks against the pot to naturally thicken the broth.",
+    "economicTip": "یکی از سریع‌ترین و ارزان‌ترین غذاهای محلی ایران با کمترین مواد اولیه.",
+    "economicTipEn": "One of Iran's simplest, most economical traditional comfort broths.",
+    "substitutes": [
+      "در صورت تمایل می‌توانید در ۵ دقیقه آخر یک تخم‌مرغ هم در آن بشکنید."
+    ],
+    "substitutesEn": [
+      "Crack an egg into the simmering broth for the last 5 minutes for extra protein."
+    ],
+    "visualPalette": [
+      "#ca8a04",
+      "#dc2626",
+      "#16a34a"
+    ],
+    "dishStyle": "soup",
+    "isVegetarian": true,
+    "isStudentFriendly": true,
+    "isKidFriendly": true
   }
 ];
