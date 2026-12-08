@@ -22,7 +22,8 @@ export function ShoppingList({ recipe, onClose, lang }: ShoppingListProps) {
 
   if (!recipe) return null;
 
-  const missing = recipe.missingIngredients;
+  const missingMain = recipe.missingIngredients;
+  const missingOptional = recipe.missingOptionalIngredients ?? [];
   const dishName = lang === 'fa' ? recipe.name : recipe.nameEn;
 
   const toggleItem = (item: string) => {
@@ -34,9 +35,10 @@ export function ShoppingList({ recipe, onClose, lang }: ShoppingListProps) {
       lang === 'fa'
         ? `لیست خرید برای «${dishName}»:`
         : `Shopping List for "${dishName}":`;
-    const text = `${header}\n${missing
-      .map((item) => `- ${translateIngredient(item, lang)}`)
-      .join('\n')}`;
+    const mainLines = missingMain.map(
+      (item) => `- ${translateIngredient(item, lang)}`
+    );
+    const text = `${header}\n${mainLines.join('\n')}`;
 
     try {
       await navigator.clipboard.writeText(text);
@@ -89,17 +91,18 @@ export function ShoppingList({ recipe, onClose, lang }: ShoppingListProps) {
         </div>
 
         <div className="p-5">
-          {missing.length === 0 ? (
+          {missingMain.length === 0 ? (
             <p className="text-sm text-emerald-700 bg-emerald-50 p-4 rounded-xl text-center font-medium">
               {t.shoppingEmpty}
             </p>
           ) : (
             <>
               <p className="text-xs text-stone-500 mb-3">
-                {formatDigits(missing.length, lang)} {t.shoppingMissingCount}
+                {formatDigits(missingMain.length, lang)}{' '}
+                {t.shoppingMissingCount}
               </p>
-              <ul className="space-y-2 mb-5 max-h-64 overflow-y-auto">
-                {missing.map((item) => {
+              <ul className="space-y-2 mb-4 max-h-56 overflow-y-auto">
+                {missingMain.map((item) => {
                   const isChecked = !!checkedItems[item];
                   return (
                     <li key={item}>
@@ -131,6 +134,19 @@ export function ShoppingList({ recipe, onClose, lang }: ShoppingListProps) {
                   );
                 })}
               </ul>
+
+              {missingOptional.length > 0 && (
+                <div className="mb-4 pt-3 border-t border-stone-100">
+                  <p className="text-[11px] font-semibold text-stone-400 mb-1.5">
+                    {t.shoppingOptionalHeading}
+                  </p>
+                  <p className="text-xs text-stone-500">
+                    {missingOptional
+                      .map((item) => translateIngredient(item, lang))
+                      .join(lang === 'fa' ? '، ' : ', ')}
+                  </p>
+                </div>
+              )}
 
               <button
                 type="button"

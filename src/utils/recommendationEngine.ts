@@ -23,6 +23,21 @@ const TIME_LIMITS: Record<TimeOption, number | null> = {
   'مهم نیست': null,
 };
 
+/**
+ * Core proteins that fundamentally define a meat/poultry/seafood dish.
+ * If a user does NOT have a dish's core protein, it should never rank above
+ * dishes they can actually cook right now.
+ */
+const CORE_PROTEIN_INGREDIENTS = new Set([
+  'گوشت خورشتی',
+  'گوشت چرخ‌کرده',
+  'مرغ',
+  'ماهی',
+  'تن ماهی',
+  'سوسیس',
+  'کالباس',
+]);
+
 export function formatDigits(
   input: string | number,
   lang: Language = 'fa'
@@ -107,14 +122,12 @@ export function scoreRecipe(
   filters: FilterState
 ): ScoredRecipe {
   const userSet = new Set(selectedIngredients);
-  const allRecipeIngredients = Array.from(
-    new Set([...recipe.mainIngredients, ...recipe.optionalIngredients])
-  );
 
   let score = 0;
   let mainMatchedCount = 0;
   const availableIngredients: string[] = [];
-  const missingIngredients: string[] = [];
+  const missingMainIngredients: string[] = [];
+  const missingOptionalIngredients: string[] = [];
 
   for (const ing of recipe.mainIngredients) {
     if (userSet.has(ing)) {
@@ -122,18 +135,40 @@ export function scoreRecipe(
       mainMatchedCount += 1;
       availableIngredients.push(ing);
     } else {
-      missingIngredients.push(ing);
+      missingMainIngredients.push(ing);
     }
   }
 
   for (const ing of recipe.optionalIngredients) {
     if (userSet.has(ing)) {
       score += 2;
-      availableIngredients.push(ing);
-    } else {
-      missingIngredients.push(ing);
+      if (!availableIngredients.includes(ing)) {
+        availableIngredients.push(ing);
+      }
+    } else if (!recipe.mainIngredients.includes(ing)) {
+      missingOptionalIngredients.push(ing);
     }
   }
+
+  const isReadyToCook =
+    recipe.mainIngredients.length > 0 && missingMainIngredients.length === 0;
+
+  const missingCoreProtein = missingMainIngredients.some((ing) =>
+    CORE_PROTEIN_INGREDIENTS.has(ing)
+  );
+
+  // Reward recipes that can be cooked immediately without shopping
+  if (isReadyToCook) {
+    score += 12;
+  }
+
+  // Penalize missing core protein so meat/chicken dishes don't outrank cookable dishes
+  if (missingCoreProtein) {
+    score -= 10;
+  }
+
+  // Penalize each missing main ingredient
+  score -= missingMainIngredients.length * 3;
 
   if (isTimeCompatible(recipe.timeMinutes, filters.selectedTime)) {
     score += 3;
@@ -153,10 +188,10 @@ export function scoreRecipe(
       : 1;
   const hasMajorityMain = mainRatio > 0.5;
 
-  const totalRequired = allRecipeIngredients.length;
+  // Match percentage strictly reflects MAIN ingredients (never inflated by optional items)
   const matchPercentage =
-    totalRequired > 0
-      ? Math.round((availableIngredients.length / totalRequired) * 100)
+    recipe.mainIngredients.length > 0
+      ? Math.round((mainMatchedCount / recipe.mainIngredients.length) * 100)
       : 0;
 
   return {
@@ -164,8 +199,12 @@ export function scoreRecipe(
     score,
     matchPercentage,
     availableIngredients,
-    missingIngredients,
+    // missingIngredients contains ONLY missing main ingredients (truthful!)
+    missingIngredients: missingMainIngredients,
+    missingOptionalIngredients,
     hasMajorityMain,
+    isReadyToCook,
+    missingCoreProtein,
   };
 }
 
@@ -206,10 +245,14 @@ export function getRecommendedRecipes(
     scoreRecipe(recipe, selectedIngredients, filters)
   );
 
-  const relevant =
+  let relevant =
     !browseAll && selectedIngredients.length > 0 && !query
       ? scored.filter((item) => item.availableIngredients.length > 0)
       : scored;
+
+  if (filters.onlyCookableNow && selectedIngredients.length > 0) {
+    relevant = relevant.filter((item) => item.isReadyToCook);
+  }
 
   relevant.sort((a, b) => {
     if (filters.sortBy === 'fastest') {
@@ -233,11 +276,28 @@ export function getRecommendedRecipes(
       return b.score - a.score;
     }
 
+    // Best match:
+    // 1. 100% cookable right now (0 missing main ingredients) first
+    if (a.isReadyToCook !== b.isReadyToCook) {
+      return a.isReadyToCook ? -1 : 1;
+    }
+    // 2. Dishes NOT missing a core protein (meat/chicken/fish) before those missing one
+    if (a.missingCoreProtein !== b.missingCoreProtein) {
+      return a.missingCoreProtein ? 1 : -1;
+    }
+    // 3. Majority of main ingredients present
     if (a.hasMajorityMain !== b.hasMajorityMain) {
       return a.hasMajorityMain ? -1 : 1;
     }
-    if (b.score !== a.score) return b.score - a.score;
-    return b.matchPercentage - a.matchPercentage;
+    // 4. Higher match percentage on main ingredients
+    if (b.matchPercentage !== a.matchPercentage) {
+      return b.matchPercentage - a.matchPercentage;
+    }
+    // 5. Fewer missing main ingredients
+    if (a.missingIngredients.length !== b.missingIngredients.length) {
+      return a.missingIngredients.length - b.missingIngredients.length;
+    }
+    return b.score - a.score;
   });
 
   return browseAll ? relevant : relevant.slice(0, limit);

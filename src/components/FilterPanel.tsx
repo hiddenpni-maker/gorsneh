@@ -172,6 +172,19 @@ export function FilterPanel({
           <button
             type="button"
             onClick={() =>
+              onChangeFilters({ onlyCookableNow: !filters.onlyCookableNow })
+            }
+            className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+              filters.onlyCookableNow
+                ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+                : 'bg-emerald-50/70 text-emerald-800 border-emerald-200 hover:bg-emerald-100'
+            }`}
+          >
+            ✅ {t.onlyCookableNow}
+          </button>
+          <button
+            type="button"
+            onClick={() =>
               onChangeFilters({ vegetarianOnly: !filters.vegetarianOnly })
             }
             className={`px-3 py-1.5 rounded-full text-xs font-medium border transition-colors ${

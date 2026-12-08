@@ -36,6 +36,7 @@ const DEFAULT_FILTERS: FilterState = {
   vegetarianOnly: false,
   studentFriendlyOnly: false,
   kidFriendlyOnly: false,
+  onlyCookableNow: false,
   sortBy: 'best_match',
   searchQuery: '',
 };

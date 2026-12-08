@@ -42,31 +42,30 @@ export function RecipeCard({
   const isTraditional = theme === 'traditional';
   const sep = lang === 'fa' ? '، ' : ', ';
 
-  const allRequired = Array.from(
-    new Set([...recipe.mainIngredients, ...recipe.optionalIngredients])
-  );
-
   const servingCalories = Math.round(
     (recipe.nutritionPer100g.calories * recipe.servingWeightGrams) / 100
   );
 
-  const matchBadgeColor =
-    recipe.matchPercentage >= 75
-      ? 'bg-emerald-600 text-white'
-      : recipe.matchPercentage >= 45
-        ? 'bg-orange-500 text-white'
-        : 'bg-stone-800/80 text-white';
+  const matchBadgeColor = recipe.isReadyToCook
+    ? 'bg-emerald-600 text-white'
+    : recipe.matchPercentage >= 65 && !recipe.missingCoreProtein
+      ? 'bg-orange-500 text-white'
+      : 'bg-stone-800/85 text-white';
 
   return (
     <article
       className={`bg-white rounded-2xl border overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between ${
-        isTraditional ? 'border-[#d9822b]/35' : 'border-stone-200'
+        recipe.isReadyToCook
+          ? 'border-emerald-400/80 ring-1 ring-emerald-500/20'
+          : isTraditional
+            ? 'border-[#d9822b]/35'
+            : 'border-stone-200'
       }`}
     >
       <div>
-        {/* Dish Artwork Header */}
+        {/* Dish Photograph Header */}
         <div
-          className="relative h-40 cursor-pointer"
+          className="relative h-44 cursor-pointer"
           onClick={() => onOpenModal(recipe)}
         >
           <RecipeImage
@@ -87,12 +86,14 @@ export function RecipeCard({
               lang === 'fa' ? 'left-3' : 'right-3'
             } text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm ${matchBadgeColor}`}
           >
-            {formatDigits(recipe.matchPercentage, lang)}% {t.matchLabel}
+            {recipe.isReadyToCook
+              ? `✓ ${t.readyToCookBadge}`
+              : `${formatDigits(recipe.matchPercentage, lang)}% ${t.matchLabel}`}
           </span>
           <span
             className={`absolute bottom-2.5 ${
               lang === 'fa' ? 'right-3' : 'left-3'
-            } inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-md bg-black/55 text-white backdrop-blur-sm`}
+            } inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-md bg-black/60 text-white backdrop-blur-sm`}
           >
             <Flame className="w-3 h-3 text-amber-300" />
             {formatDigits(servingCalories, lang)} {t.kcalPerServing}
@@ -127,24 +128,41 @@ export function RecipeCard({
           <div className="w-full h-1.5 bg-stone-100 rounded-full overflow-hidden mb-3.5">
             <div
               className={`h-full rounded-full transition-all duration-300 ${
-                isTraditional ? 'bg-[#0d6e6e]' : 'bg-emerald-500'
+                recipe.isReadyToCook
+                  ? 'bg-emerald-500'
+                  : isTraditional
+                    ? 'bg-[#0d6e6e]'
+                    : 'bg-emerald-500'
               }`}
               style={{ width: `${recipe.matchPercentage}%` }}
             />
           </div>
 
-          {/* Ingredients breakdown */}
+          {/* Ingredients breakdown: clearly separated Main vs Optional */}
           <div className="space-y-2 text-xs">
             <div>
-              <span className="font-semibold text-stone-700 block mb-0.5">
-                {t.requiredIngredients}
+              <span className="font-semibold text-stone-700">
+                {t.mainIngredientsLabel}{' '}
               </span>
-              <p className="text-stone-500 leading-relaxed">
-                {allRequired
+              <span className="text-stone-600 leading-relaxed">
+                {recipe.mainIngredients
                   .map((ing) => translateIngredient(ing, lang))
                   .join(sep)}
-              </p>
+              </span>
             </div>
+
+            {recipe.optionalIngredients.length > 0 && (
+              <div className="text-[11px] text-stone-400 leading-relaxed">
+                <span className="font-medium text-stone-500">
+                  {t.optionalIngredientsLabel}{' '}
+                </span>
+                <span>
+                  {recipe.optionalIngredients
+                    .map((ing) => translateIngredient(ing, lang))
+                    .join(sep)}
+                </span>
+              </div>
+            )}
 
             {recipe.availableIngredients.length > 0 && (
               <div className="flex items-start gap-1.5 text-emerald-700 bg-emerald-50/70 p-2 rounded-xl">

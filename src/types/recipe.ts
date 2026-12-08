@@ -79,7 +79,10 @@ export interface ScoredRecipe extends Recipe {
   matchPercentage: number;
   availableIngredients: string[];
   missingIngredients: string[];
+  missingOptionalIngredients: string[];
   hasMajorityMain: boolean;
+  isReadyToCook: boolean;
+  missingCoreProtein: boolean;
 }
 
 export interface FilterState {
@@ -89,6 +92,7 @@ export interface FilterState {
   vegetarianOnly: boolean;
   studentFriendlyOnly: boolean;
   kidFriendlyOnly: boolean;
+  onlyCookableNow: boolean;
   sortBy: SortOption;
   searchQuery: string;
 }

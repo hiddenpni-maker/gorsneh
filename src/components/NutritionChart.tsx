@@ -273,9 +273,14 @@ export function NutritionChart({ recipe, lang, theme }: NutritionChartProps) {
         </div>
       </div>
 
-      <p className="text-[11px] text-stone-400 text-center">
-        {t.dailyValueNote}
-      </p>
+      <div className="space-y-1 text-center pt-1">
+        <p className="text-[11px] text-stone-500 font-medium">
+          {t.dailyValueNote}
+        </p>
+        <p className="text-[11px] text-stone-400 leading-relaxed">
+          {t.nutritionEstimateNote}
+        </p>
+      </div>
     </div>
   );
 }
